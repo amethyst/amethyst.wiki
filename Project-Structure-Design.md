@@ -1,3 +1,9 @@
+For Amethyst to be reusable, game developers must have a standardized file structure that is clean, standardized, easy to iterate on, and easy to deploy. However, since modularity is also a goal, each resulting game binary and resource hierarchy is at least somewhat tailored to that specific game project. The cost of this is that there is no guarantee that the resource files from game A will run correctly with a binary from game B, or vice versa, even if both games are using the Amethyst engine.
+
+However, the game developer gains much more in terms of flexibility (the game project can grow organically and can be developed in the developer's personal style) and optimization (the finished game can shed any unused features or data it doesn't need). Therefore, the Amethyst project structure must have a base, minimal hierarchy that is shared across all projects while ensuring the freedom to add first- or third-party expansions.
+
+> Note: The creation, iteration, and deployment of Amethyst game projects can be done easily with the tool provided in the `amethyst_cli` crate.
+
 ## Minimal Project Hierarchy
 
 The most basic Amethyst project should look like this:
@@ -12,9 +18,9 @@ The most basic Amethyst project should look like this:
     * input.yml (Input key bindings)
   * Cargo.toml (Cargo dependencies file)
 
-## Optional Expansions
+## Optional System Expansions
 
-Adding more systems to your Amethyst game project will add more files/folders to the project's resources hierarchy.
+Adding more engine systems (first- or third-party) to your Amethyst game project may add more files/folders to the project's resources hierarchy.
 
 ### Audio System
 
@@ -47,4 +53,5 @@ When publishing a finished game, the file structure must look like this:
 * **your_published_game**
   * **save** (Game save files)
   * resources.zip (Compressed version of your resources hierarchy)
-  * your_finished_game{.exe, .bin} (Application executable)
+  * libamethyst_* (Dynamically-linked Amethyst systems, as *.dll/.so/.dylib)
+  * your_finished_game (Application executable, as *.exe/.bin)
