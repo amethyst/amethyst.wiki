@@ -13,6 +13,7 @@
 * Engine
   * Entities/Components
   * Systems
+    * Configuration
   * Project Structure
 * [Renderer][re]
 * Tooling
