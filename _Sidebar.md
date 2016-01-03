@@ -1,4 +1,4 @@
-**Getting Started**
+**Basics**
 
 * [Home][ho]
 * [Amethyst Book][ab]
@@ -8,7 +8,7 @@
 [ab]: http://ebkalderon.github.io/amethyst/
 [ar]: http://ebkalderon.github.io/amethyst/doc/amethyst/index.html
 
-**Design Documents**:
+**Design Documents**
 
 * Engine
   * Entities/Components
