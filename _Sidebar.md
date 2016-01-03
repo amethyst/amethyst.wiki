@@ -1,21 +1,21 @@
 **Getting Started**
 
 * [Home][ho]
+* [Amethyst Book][ab]
+* [API Reference][ar]
 
 [ho]: https://github.com/ebkalderon/amethyst/wiki
+[ab]: http://ebkalderon.github.io/amethyst/
+[ar]: http://ebkalderon.github.io/amethyst/doc/amethyst/index.html
 
 **Design Documents**:
 
 * Engine
   * Entities/Components
   * Systems
-    * Audio
-    * Rendering
-    * Scripting
-    * UI
-* [Renderer][re]
-* Workflow
-  * amethyst_cli
   * Project Structure
+* [Renderer][re]
+* Tooling
+  * CLI
 
 [re]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
