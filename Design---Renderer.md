@@ -1,5 +1,3 @@
-# Renderer Design
-
 Central to a visually impressive game is a powerful renderer. The document below
 describes the design decisions behind the rendering engine developed for
 Amethyst.
