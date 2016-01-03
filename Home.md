@@ -10,11 +10,12 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 
 ### Design Documents
 
-These pages describe the overall design for Amethyst going forward. Peek into Amethyst's innards and learn how it works.
+These pages describe the overall design for Amethyst going forward. Peek into the engine's innards and learn how it works.
 
 * Engine
   * Entities/Components 
   * Systems
+    * Configuration
   * Project Structure
 * [Renderer][re]
 * Tooling
