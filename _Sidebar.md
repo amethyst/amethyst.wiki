@@ -13,11 +13,12 @@
 * Engine
   * Entities/Components
   * Systems
-    * Configuration
+    * [Configuration][cf]
   * [Project Structure][ps]
 * [Renderer][re]
 * Tooling
   * CLI
 
+[cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
 [re]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
