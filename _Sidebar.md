@@ -14,9 +14,10 @@
   * Entities/Components
   * Systems
     * Configuration
-  * Project Structure
+  * [Project Structure][ps]
 * [Renderer][re]
 * Tooling
   * CLI
 
+[ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
 [re]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
