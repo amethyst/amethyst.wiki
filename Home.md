@@ -14,13 +14,14 @@ These pages describe the overall design for Amethyst going forward. Peek into th
 
 * Engine
   * Entities/Components 
-  * Systems
+  * [Systems][sy]
     * [Configuration][cf]
   * [Project Structure][ps]
 * [Renderer][re]
 * Tooling
   * [CLI][ct]
 
+[sy]: https://github.com/ebkalderon/amethyst/wiki/Systems-Design
 [cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
 [re]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
