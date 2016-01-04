@@ -72,7 +72,7 @@ main parts:
    * Backends are selected by users at compile time. For the sake of runtime
      overhead and stability, dynamic switching of backends is not supported.
 
-![Overall](http://ebkalderon.github.io/amethyst/internals/overall.png)
+![Overall](http://ebkalderon.github.io/amethyst/images/renderer_overall.png)
 
 ## Example Usage
 
