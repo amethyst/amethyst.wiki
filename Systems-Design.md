@@ -12,7 +12,7 @@ Some examples of useful systems include:
 ## Tentative Design
 
 ```rust
-use amethyst::engine::{System, SystemArgs};
+use amethyst::engine::{System, SystemArg};
 
 pub struct MySystem;
 
