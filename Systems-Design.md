@@ -33,7 +33,7 @@ impl System for MySystem {
 }
 ```
 
-Systems are loaded in the engine by adding lines to the "config.yml" in the following format:
+Systems are loaded in the engine by adding lines to the "config.yml" file in the following format:
 
 ```yaml
 systems:
