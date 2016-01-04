@@ -2,7 +2,7 @@ For Amethyst to be reusable, game developers must have a standardized file struc
 
 However, the game developer gains much more in terms of flexibility (the game project can grow organically and can be developed in the developer's personal style) and optimization (the finished game can shed any unused features or data it doesn't need). Therefore, the Amethyst project structure must have a base, minimal hierarchy that is consistent across all projects while ensuring the freedom to add first- or third-party expansions.
 
-> Note: The creation, iteration, and deployment of Amethyst game projects can be done easily with the `amethyst` [CLI tool][ct].
+> Note: The creation, iteration, and deployment of Amethyst game projects can be done easily with the [CLI tool][ct].
 
 [ct]: https://github.com/ebkalderon/amethyst/wiki/CLI-Tool-Design
 
