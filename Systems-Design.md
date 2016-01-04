@@ -8,3 +8,35 @@ Some examples of useful systems include:
 * Scripting
 * UI
 * etc...
+
+## Tentative Design
+
+```rust
+use amethyst::engine::{System, SystemArgs};
+
+pub struct MySystem;
+
+impl System for MySystem {
+    fn on_start(&mut self, game: &Game, args: Vec<SystemArg>) {
+        for arg in args {
+            // Process arguments
+        }
+    }
+
+    fn iterate(&mut self, game: &Game) {
+
+    }
+
+    fn on_stop(&mut self, game: &Game) {
+        // ...
+    }
+}
+```
+
+Systems are loaded in the engine by adding lines to the "config.yml" in the following format:
+
+```yaml
+systems:
+    - system_name: [arg1, arg2, ..., argN]
+    - ...
+```
