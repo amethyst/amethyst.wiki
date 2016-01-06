@@ -1,3 +1,5 @@
+## Engine Configuration
+
 The base Amethyst "config.yml" file design looks something like this:
 
 ```yaml
@@ -13,11 +15,11 @@ display:
     resolution: [1024, 768]
 ```
 
-## Optional System Expansions
+### Optional System Expansions
 
 Adding more engine systems (first- or third-party) to your Amethyst game project may add more keys and options to config.yml, or even entire new configuration files.
 
-### Audio System
+#### Audio System
 
 ```yaml
 audio:
@@ -25,7 +27,7 @@ audio:
     spatialization: true
 ```
 
-### Rendering System
+#### Rendering System
 
 ```yaml
 rendering:
@@ -69,10 +71,40 @@ pipelines:
         - screen
 ```
 
-### UI System
+#### UI System
 
 ```yaml
 ui:
     invert_colors: false
     scale: 1.0
+```
+
+## Input Configuration
+
+The "input.yml" file is empty by default, or perhaps a simple `---`, marking a YAML document. Similar to the Unreal Engine, keybindings are stored in terms of *action mappings*. These are dictionaries of strings called *actions* mapping to one or more *inputs*. See the example below for a basic sidescroller action mapping:
+
+```yaml
+---
+jump:                          # Action
+    keyboard: Space              # Input
+    gamepad: A                   # Input
+
+pause:                         # Action
+    keyboard: [Escape, Pause]    # Input array
+    gamepad: Start               # Input
+
+quit:                          # Action
+    keyboard: F10                # Input
+
+show_console:                  # Action
+    keyboard: Backtick           # Input
+    gamepad: Back                # Input
+
+walk_left:                     # Action
+    keyboard: LeftArrow          # Input
+    gamepad: DPadLeft            # Input
+
+walk_right:                    # Action
+    keyboard: RightArrow         # Input
+    gamepad: DPadRight           # Input
 ```
