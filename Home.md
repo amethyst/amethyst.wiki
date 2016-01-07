@@ -6,7 +6,7 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 * A crate-level API reference can be found [here][ar].
 
 [ab]: http://ebkalderon.github.io/amethyst/
-[ar]: http://ebkalderon.github.io/amethyst/doc/amethyst/index.html
+[ar]: http://ebkalderon.github.io/amethyst/doc/amethyst/
 
 ### Design Documents
 
