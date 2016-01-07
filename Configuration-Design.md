@@ -1,3 +1,5 @@
+As much as TOML is great as a human-readable configuration file format, it doesn't deal with hierarchical and/or serialized data very well. As such, YAML seems like the next best choice as it is "good enough" for both human and machine tasks.
+
 ## Engine Configuration
 
 The base Amethyst "config.yml" file design looks something like this:
