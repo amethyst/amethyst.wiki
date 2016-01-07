@@ -1,8 +1,10 @@
 The development of an Amethyst project can be further automated by installing a crate called `amethyst_cli`. In it, a command-line tool simply called `amethyst` will be provided, which lets you create, edit, and publish game projects. This tool acts as a special frontend of sorts for Rust's Cargo package manager, creating the [resources structure][rs] and adding/removing Cargo dependencies for you.
 
+Here is the link to the WIP implementation of this design: https://github.com/ebkalderon/amethyst_cli
+
 [rs]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
 
-## Example Usage
+## Tentative Design
 
 Below are some mockups of the typical workflow of the command-line project management tool. Note the intentional similarity to Cargo.
 
@@ -76,3 +78,34 @@ $ ls -F published
 resources.zip save/ your_game*
 $
 ```
+
+## Tentative Design 2
+
+Amethyst-CLI has already seen some implementation. In practice, the usage string, while similar to the first design above, now looks like this:
+
+```
+$ amethyst -h
+amethyst_cli 0.1.0
+Command-line interface for working with Amethyst
+
+USAGE:
+	amethyst [FLAGS] [SUBCOMMAND]
+
+FLAGS:
+    -h, --help       Prints help information
+    -q, --quiet      No output printed to stdout
+    -V, --version    Prints version information
+    -v, --verbose    Use verbose output
+
+SUBCOMMANDS:
+    build     Compiles the current project and all of its dependencies
+    clean     Removes the target directory
+    deploy    Compresses and deploys the project as a distributable program
+    help      Prints this message
+    module    Adds or removes engine subsystems
+    new       Creates a new Amethyst game project
+    run       Runs the main binary of the game
+$
+```
+
+> TODO: Updated usage designs, especially in regards to `module` and `deploy`, are solely needed.
