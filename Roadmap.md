@@ -4,6 +4,7 @@
 
 * [ ] Core Functionality
    * [ ] Implement Game structure
+   * [ ] Stabilize state management
 
 ### Version 0.1.0
 
