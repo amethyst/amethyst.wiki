@@ -2,7 +2,7 @@ In section 1.2.1 of his seminal textbook, [*Game Engine Architecture*][ga], Jaso
 
 [ga]: https://www.amazon.com/dp/1466560010/
 
-The above requirements directly call for game state management to be built into the engine itself. Some available engines don't expose a game state machine directly to their users for various reasons. This is fine for simple games, yet a cursory Google search shows that users who want to make more complex games usually end up [writing their own game state managers][gs] anyway.
+The above requirements call for game state management to be built into the engine itself. Some available engines don't expose a game state machine directly to their users for various reasons. This is fine for simple games, yet a cursory Google search shows that users who want to make more complex games usually end up [writing their own game state managers][gs] anyway.
 
 [gs]: http://rusticode.com/2013/12/11/creating-game-manager-using-state-machine-and-singleton-pattern-in-unity3d/
 
