@@ -6,17 +6,16 @@ The above requirements call for game state management to be built into the engin
 
 [gs]: http://rusticode.com/2013/12/11/creating-game-manager-using-state-machine-and-singleton-pattern-in-unity3d/
 
-As such, the best course of action should be to create an clear, reproducible, and maintainable game state machine and integrate it directly into the engine.
+As such, the best course of action is to create a usable and maintainable game state machine and have client applications define their own states and transitions as they like.
 
 ## Goals
 
-* Develop a reusable state machine tailored specifically for the development of "soft real-time temporal simulations", including, but not limited to:
+* Develop a clear, reproducible, reusable state machine tailored specifically for the development of "soft real-time temporal simulations", including, but not limited to:
   * Games
   * Architectural visualizations
   * Machinima
   * Military simulations
 * Design a snapshot creation and replication system.
-* Allow the 
 
 ## Non-Goals
 
