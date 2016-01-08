@@ -11,6 +11,7 @@
 **Design Documents**
 
 * Engine
+  * [Game State Machine][gs]
   * Entities/Components
   * [Systems][sy]
     * [Configuration][cf]
@@ -19,6 +20,7 @@
 * Tooling
   * [CLI][ct]
 
+[gs]: https://github.com/ebkalderon/amethyst/wiki/Game-State-Machine-Design
 [sy]: https://github.com/ebkalderon/amethyst/wiki/Systems-Design
 [cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
