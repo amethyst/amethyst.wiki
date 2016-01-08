@@ -13,6 +13,7 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 These pages describe the overall design for Amethyst going forward. It's very much in a nebulous state right now, but you can peek at the details if you're interested in what it could become.
 
 * Engine
+  * [Game State Machine][gs]
   * Entities/Components 
   * [Systems][sy]
     * [Configuration][cf]
@@ -21,6 +22,7 @@ These pages describe the overall design for Amethyst going forward. It's very mu
 * Tooling
   * [CLI][ct]
 
+[gs]: https://github.com/ebkalderon/amethyst/wiki/Game-State-Machine-Design
 [sy]: https://github.com/ebkalderon/amethyst/wiki/Systems-Design
 [cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
