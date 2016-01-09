@@ -6,9 +6,8 @@
   * [ ] Implement Game structure
   * [ ] Stabilize state management
 * [ ] Renderer
-  * [ ] Frontend
-    * [ ] Submission format
-      * [x] Scalable SF to IR translation
+  * [x] Frontend
+    * [x] Scalable SF to IR translation
   * [x] Intermediate Representation
     * [x] Move GPU state modeling from Backend to IR
   * [ ] Backend
