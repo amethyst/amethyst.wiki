@@ -7,7 +7,7 @@
   * [ ] Stabilize state management
 * [ ] Renderer
   * [x] Frontend
-    * [x] Scalable SF to IR translation
+    * [x] Scalable objects/lights to IR translation
   * [x] Intermediate Representation
     * [x] Move GPU state modeling from Backend to IR
   * [ ] Backend
