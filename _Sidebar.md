@@ -8,6 +8,16 @@
 [ab]: http://ebkalderon.github.io/amethyst/
 [ar]: http://ebkalderon.github.io/amethyst/doc/amethyst/index.html
 
+**Package List**
+
+* [amethyst][am]
+* [amethyst_cli][ac]
+* [amethyst_opengl][ao]
+
+[am]: https://crates.io/crates/amethyst/
+[ac]: https://crates.io/crates/amethyst_cli/
+[ao]: https://github.com/ebkalderon/amethyst_o
+
 **Design Documents**
 
 * Engine
