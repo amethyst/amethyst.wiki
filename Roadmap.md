@@ -47,7 +47,7 @@
   * [ ] Basic module API
   * [ ] Create Rendering module
 * [ ] Renderer
-  * [ ] Separate as separate package
+  * [ ] Separate as independent package
   * [ ] Frontend
     * [ ] RenderPipeline structure
     * [ ] RenderPipeline parsing
