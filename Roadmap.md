@@ -6,7 +6,13 @@
   * [ ] Implement Game structure
   * [ ] Stabilize state management
 * [ ] Renderer
-  * [ ] Redesign GPU resource management
+  * [ ] Frontend
+    * [ ] Submission format
+      * [x] Scalable SF to IR translation
+  * [x] Intermediate Representation
+    * [x] Move GPU state modeling from Backend to IR
+  * [ ] Backend
+    * [ ] Redesign GPU resource management
 
 ### Version 0.1.0 "Uncanny Snow"
 
@@ -21,21 +27,38 @@
 * [x] Renderer Barebones
   * [x] Frontend skeleton
     * [x] Base submission format
-    * [ ] Submission format to IR translation
-    * [ ] RenderPipeline structure
-    * [ ] RenderPipeline parsing
-      * [ ] GPU resource initialization
-    * [ ] Integrate multithreading
   * [x] Intermediate Representation
     * [x] Command/CommandBuffer
-    * [ ] CommandEncoder
+    * [x] CommandEncoder
       * [x] CommandBuffer building
-      * [ ] Sort key generation
-    * [ ] CommandQueue
+    * [x] CommandQueue
       * [x] Sorting of queued CommandBuffers
-      * [ ] Integrate multithreading
   * [x] Backend API
     * [x] Traits
     * [x] GPU types (enums, handles, etc.)
     * [x] GPU state modeling
-    * [ ] GPU resource creation/destruction/caching
+
+---
+
+### Future
+
+* [ ] Core Functionality
+* [ ] Modules
+  * [ ] Basic module API
+  * [ ] Create Rendering module
+* [ ] Renderer
+  * [ ] Separate as separate package
+  * [ ] Frontend
+    * [ ] RenderPipeline structure
+    * [ ] RenderPipeline parsing
+      * [ ] GPU resource initialization
+      * [ ] Uniform support
+    * [ ] Submission format
+      * [ ] Lights
+      * [ ] Objects
+    * [ ] Integrate multithreading
+  * [ ] Intermediate Representation
+    * [ ] CommandEncoder
+      * [ ] Sort key generation
+    * [ ] CommandQueue
+      * [ ] Integrate multithreading
