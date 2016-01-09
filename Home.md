@@ -8,6 +8,16 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 [ab]: http://ebkalderon.github.io/amethyst/
 [ar]: http://ebkalderon.github.io/amethyst/doc/amethyst/
 
+### Package List
+
+* [amethyst][am] - The game engine code itself
+* [amethyst_cli][ac] - Command-line tool for managing Amethyst projects
+* [amethyst_opengl][ao] - Proof-of-concept OpenGL renderer backend
+
+[am]: https://crates.io/crates/amethyst/
+[ac]: https://crates.io/crates/amethyst_cli/
+[ao]: https://github.com/ebkalderon/amethyst_opengl
+
 ### Design Documents
 
 These pages describe the overall design for Amethyst going forward. It's very much in a nebulous state right now, but you can peek at the details if you're interested in what it could become.
