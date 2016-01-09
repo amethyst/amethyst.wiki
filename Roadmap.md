@@ -5,7 +5,7 @@
 * [ ] Core Functionality
   * [ ] Implement Game structure
   * [ ] Stabilize state management
-* [ ] Renderer
+* [ ] Renderer Refinement
   * [x] Frontend
     * [x] Scalable objects/lights to IR translation
   * [x] Intermediate Representation
