@@ -2,6 +2,8 @@ Amethyst follows semantic versioning as best it can. For those unfamiliar with t
 
 [sv]: http://semver.org/
 
+> Note: The 0.1.X-0.2.0 releases are kind of botched from a semantic versioning perspective. After 0.2.0, Amethyst will adhere more strictly to the standard.
+
 ## Goals
 
 ### Version 0.2.0 "Explosive Cleric"
