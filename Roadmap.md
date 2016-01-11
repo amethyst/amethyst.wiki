@@ -2,9 +2,8 @@
 
 ### Version 0.2.0 "Explosive Cleric"
 
-* [ ] Core Functionality
-  * [ ] Implement Game structure
-  * [ ] Stabilize state management
+* [x] Core Functionality
+  * [x] Stabilize state management
 * [ ] Renderer Refinement
   * [x] Frontend
     * [x] Scalable objects/lights to IR translation
