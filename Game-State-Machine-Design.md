@@ -27,3 +27,49 @@ Traditional finite state machines are a bit difficult to implement [the industry
 
 [pa]: https://en.wikipedia.org/wiki/Pushdown_automaton
 [gs]: http://gamedevgeek.com/tutorials/managing-game-states-in-c/
+
+```rust
+struct Intro;
+
+impl State for Intro {
+    fn on_start(&mut self) {
+        println!("My Awesome Game");
+    }
+
+    fn update(&mut self, _delta: Duration) -> Trans {
+        Trans::Switch(Box::new(Game))
+    }
+}
+
+struct Game;
+
+impl State for Game {
+    fn on_leave(&mut self) {
+        // Dim the screen
+    }
+
+    fn on_return(&mut self) {
+        // Un-dim the screen
+    }
+
+    fn update(&mut self, _delta: Duration) -> Trans {
+        if should_pause {
+            Trans::Push(Box::new(Paused))
+        }
+        // Gameplay...
+        Trans::None
+    }
+}
+
+struct Paused;
+
+impl State for Paused {
+    fn update(&mut self, _delta: Duration) -> Trans {
+        if user_clicked_resume {
+            Trans::Pop
+        }
+        // Render pause screen...
+        Trans::None
+    }
+}
+```
