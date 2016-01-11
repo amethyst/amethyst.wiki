@@ -1,3 +1,7 @@
+This project tries its best to follow *semantic versioning* in its releases. To read more about it, see the [Semantic Versioning website][sv].
+
+[sv]: http://semver.org/
+
 ## Goals
 
 ### Version 0.2.0 "Explosive Cleric"
