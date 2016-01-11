@@ -41,6 +41,8 @@
 ### Future
 
 * [ ] Core Functionality
+  * [ ] Resource loading and streaming
+  * [ ] Configuration file parsing
 * [ ] Modules
   * [ ] Basic module API
   * [ ] Create Rendering module
