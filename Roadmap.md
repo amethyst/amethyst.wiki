@@ -1,4 +1,4 @@
-This project tries its best to follow *semantic versioning* in its releases. To read more about it, see the [Semantic Versioning website][sv].
+This project follows semantic versioning as best it can. To read more about it, see [this page][sv].
 
 [sv]: http://semver.org/
 
