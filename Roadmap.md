@@ -1,4 +1,4 @@
-This project follows semantic versioning as best it can. To read more about it, see [this page][sv].
+Amethyst follows semantic versioning as best it can. For those unfamiliar with this strategy, see [this page][sv]. Since this project is only in its 0.X.Y series, the overall API cannot be considered stable. Expect some breakage when upgrading from version to version.
 
 [sv]: http://semver.org/
 
