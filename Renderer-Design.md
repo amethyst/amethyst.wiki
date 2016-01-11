@@ -79,18 +79,18 @@ main parts:
 ```rust
 //! This is a dummy program making direct use of the renderer.
 
-extern crate amethyst;
-extern crate amethyst_opengl;
+extern crate amethyst_renderer;
+extern crate amethyst_renderergl;
 
-use amethyst::renderer::*;
-use amethyst_opengl::BackendGl;
+use amethyst_renderer::*;
+use amethyst_renderergl::GlBackend;
 
 fn main() {
     // Describe our render path, e.g. forward, deferred, depth pre-pass, etc.
     let mut example = RenderPath { ... };
 
     // Initialize the renderer with our choice of backend.
-    let mut frontend = Frontend::new(BackendGl);
+    let mut frontend = Frontend::new(GlBackend);
     frontend.use_path(example);
 
     loop {
