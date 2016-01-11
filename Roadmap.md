@@ -47,6 +47,7 @@ Amethyst follows semantic versioning as best it can. For those unfamiliar with t
 * [ ] Core Functionality
   * [ ] Resource loading and streaming
   * [ ] Configuration file parsing
+  * [ ] State snapshot/restore/playback
 * [ ] Modules
   * [ ] Basic module API
   * [ ] Create Rendering module
