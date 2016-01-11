@@ -86,12 +86,17 @@ use amethyst_renderer::*;
 use amethyst_renderergl::GlBackend;
 
 fn main() {
+    // Describe the buffers, shaders, etc. to be loaded.
+    let resources = Resources { .. };
+
     // Describe our render path, e.g. forward, deferred, depth pre-pass, etc.
     let mut example = RenderPath { ... };
 
-    // Initialize the renderer with our choice of backend.
-    let mut frontend = Frontend::new(GlBackend);
-    frontend.use_path(example);
+    // Initialize the renderer with our choice of backend and render path.
+    let mut frontend = Frontend::new(GlBackend, example);
+
+    // Load our GPU resources and get resource handles back.
+    let mut handles = frontend.load_resources(resources);
 
     loop {
         // Collect all data needed for rendering.
