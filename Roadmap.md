@@ -6,7 +6,7 @@ Amethyst follows semantic versioning as best it can. For those unfamiliar with t
 
 ## Goals
 
-### Version 0.2.0 "Explosive Cleric"
+### Version 0.X.Y "Explosive Cleric"
 
 * [x] Core Functionality
   * [x] Stabilize state management
