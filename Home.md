@@ -22,9 +22,11 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 
 ### Design Documents
 
-These pages describe the overall design for Amethyst going forward. Anyone willing to contribute to these documents **must** read all the links in the ["Design Inspiration" section of CONTRIBUTING.md][di]. It's very much in a nebulous state right now, but you can peek at the details if you're interested in what it could become.
+These pages describe the overall design for Amethyst going forward. Anyone willing to contribute to these documents **must** read all the links in the ["Design Inspiration" section of the Contribution Guidelines][di].
 
 [di]: https://github.com/ebkalderon/amethyst/blob/master/CONTRIBUTING.md#useful-resources
+
+Amethyst's overall design is very much in a nebulous state right now, but you can peek at the details if you're interested in what it could become.
 
 * Engine
   * [Game State Machine][gs]
