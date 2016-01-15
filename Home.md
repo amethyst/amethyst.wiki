@@ -48,5 +48,10 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 ### Development
 
 * [Roadmap][rm]
+* Open Issues
+  * [Amethyst Tracker][ie]
+  * [Amethyst-CLI Tracker][ic]
 
 [rm]: https://github.com/ebkalderon/amethyst/wiki/Roadmap
+[ie]: https://github.com/ebkalderon/amethyst/issues
+[ic]: https://github.com/ebkalderon/amethyst_cli/issues
