@@ -8,6 +8,9 @@ Amethyst follows semantic versioning as best it can. For those unfamiliar with t
 
 ### Version 0.X.Y "Explosive Cleric"
 
+* [ ] Repository Changes
+  * [ ] Separation of engine into separate crates and subcrates
+  * [ ] Consolidation of engine crates into one Git repository, tools into another
 * [x] Core Functionality
   * [x] Stabilize state management
     * [ ] State snapshot/restore/playback
