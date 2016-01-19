@@ -10,6 +10,18 @@ Amethyst follows semantic versioning as best it can. For those unfamiliar with t
 
 * [x] Core Functionality
   * [x] Stabilize state management
+    * [ ] State snapshot/restore/playback
+  * [ ] Implement thread-safe ECS framework
+    * [x] Entity management
+    * [x] Component management
+    * [ ] World
+      * [ ] Encapsulation of entities and components
+      * [ ] Snapshot/restore
+    * [ ] Systems (aka Processors)
+      * [ ] API stabilization
+      * [ ] Parallel reading of World
+      * [ ] Priority designation
+      * [ ] Deferred submission of World updates
 * [ ] Renderer Refinement
   * [x] Frontend
     * [x] Scalable objects/lights to IR translation
@@ -49,7 +61,6 @@ Amethyst follows semantic versioning as best it can. For those unfamiliar with t
 * [ ] Core Functionality
   * [ ] Resource loading and streaming
   * [ ] Configuration file parsing
-  * [ ] State snapshot/restore/playback
 * [ ] Modules
   * [ ] Basic module API
   * [ ] Create Rendering module
