@@ -23,10 +23,10 @@ As such, the best course of action is to create a usable and maintainable game s
 
 ## Tentative Design
 
-Traditional finite state machines are a bit difficult to implement [the industry-norm object-oriented way][gs] in Rust. It would perhaps be better to pursue a [*pushdown automaton*][pa] instead, where pushdown automata are state machines that operate as a variable stack of states that are pushed and popped in addition to switching between a fixed set of game states. One advantage is that states being pushed and popped are owned by the stack itself, making it very borrow-checker friendly. Another advantage is that pushdown automata allow for some neat tricks, e.g. going from `Game -> Paused Menu -> Options Menu` and still seeing the game rendering behind the dialog boxes.
+Traditional finite state machines are a bit difficult to implement [the industry-norm object-oriented way][ma] in Rust. It would perhaps be better to pursue a [*pushdown automaton*][pa] instead, where pushdown automata are state machines that operate as a variable stack of states that are pushed and popped in addition to switching between a fixed set of game states. One advantage is that states being pushed and popped are owned by the stack itself, making it very borrow-checker friendly. Another advantage is that pushdown automata allow for some neat tricks, e.g. going from `Game -> Paused Menu -> Options Menu` and still seeing the game rendering behind the dialog boxes.
 
 [pa]: https://en.wikipedia.org/wiki/Pushdown_automaton
-[gs]: http://gamedevgeek.com/tutorials/managing-game-states-in-c/
+[ma]: http://gamedevgeek.com/tutorials/managing-game-states-in-c/
 
 ```rust
 struct Intro;
