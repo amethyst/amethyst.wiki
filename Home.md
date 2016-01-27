@@ -13,10 +13,10 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 ### Package List
 
 * [amethyst][am] - The game engine code itself
-* [amethyst_cli][ac] - Command-line tool for managing Amethyst projects
+* [amethyst_tools][at] - Command-line tools to help manage game projects
 
 [am]: https://crates.io/crates/amethyst/
-[ac]: https://crates.io/crates/amethyst_cli/
+[at]: https://crates.io/crates/amethyst_tools/
 
 ### Design Documents
 
