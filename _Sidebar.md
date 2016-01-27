@@ -14,7 +14,7 @@
 * [amethyst_tools][at]
 
 [am]: https://crates.io/crates/amethyst/
-[ac]: https://crates.io/crates/amethyst_tools/
+[at]: https://crates.io/crates/amethyst_tools/
 
 **Design Documents**
 
