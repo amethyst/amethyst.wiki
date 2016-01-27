@@ -25,13 +25,11 @@ Amethyst follows semantic versioning as best it can. For those unfamiliar with t
       * [ ] Parallel reading of World
       * [ ] Priority designation
       * [ ] Deferred submission of World updates
-* [ ] Renderer Refinement
-  * [x] Frontend
-    * [x] Scalable objects/lights to IR translation
-  * [x] Intermediate Representation
-    * [x] Move GPU state modeling from Backend to IR
-  * [ ] Backend
-    * [ ] Redesign GPU resource management
+* [x] Renderer clean-up
+  * [x] Clean up old code
+  * [x] Pull in [GFX][gr] dependency
+
+[gr]: https://github.com/gfx-rs/gfx
 
 ### Version 0.1.0 "Uncanny Snow"
 
