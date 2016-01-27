@@ -12,11 +12,9 @@
 
 * [amethyst][am]
 * [amethyst_cli][ac]
-* [amethyst_opengl][ao]
 
 [am]: https://crates.io/crates/amethyst/
 [ac]: https://crates.io/crates/amethyst_cli/
-[ao]: https://github.com/ebkalderon/amethyst_opengl/
 
 **Design Documents**
 
