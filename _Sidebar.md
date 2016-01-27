@@ -11,10 +11,10 @@
 **Package List**
 
 * [amethyst][am]
-* [amethyst_cli][ac]
+* [amethyst_tools][at]
 
 [am]: https://crates.io/crates/amethyst/
-[ac]: https://crates.io/crates/amethyst_cli/
+[ac]: https://crates.io/crates/amethyst_tools/
 
 **Design Documents**
 
