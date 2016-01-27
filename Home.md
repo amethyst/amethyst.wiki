@@ -14,11 +14,9 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 
 * [amethyst][am] - The game engine code itself
 * [amethyst_cli][ac] - Command-line tool for managing Amethyst projects
-* [amethyst_opengl][ao] - Proof-of-concept OpenGL renderer backend
 
 [am]: https://crates.io/crates/amethyst/
 [ac]: https://crates.io/crates/amethyst_cli/
-[ao]: https://github.com/ebkalderon/amethyst_opengl
 
 ### Design Documents
 
