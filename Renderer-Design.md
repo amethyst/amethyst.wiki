@@ -10,8 +10,8 @@ Amethyst.
 * Design a simple and high-level submission format. Clients should never
   directly alter low-level GPU state in code.
   * Frames, objects, and lights.
-* Develop an API-agnostic intermediate representation that is easy to serialize
-  and de-serialized.
+* Develop an intermediate representation that is easy to serialize
+  and de-serialize.
   * Can be used for remote tool slaving. For example, you could place a frontend
     on your development machine and have backends on your testbed machine, phone,
     game console, etc. As you make changes on your development box, you can
