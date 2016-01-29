@@ -1,10 +1,8 @@
-> The current release series is codenamed "Explosive Cleric" (0.2.X)!
-
 Every major release of Amethyst is given a unique codename, signifying some sort of breaking change in the API. Though the project adheres to [Semantic Versioning][sv], which technically makes codenames redundant, it can serve as a fun, quirky game that lends a little bit of human warmth and humor to an otherwise concrete and task-oriented project.
 
 [sv]: http://semver.org/
 
-Please see the [relevant issues on our tracker][is] marked with the tag `note: codenames` to post your suggestions. Enjoy bikeshedding!
+Please see the [relevant issues on our tracker][is] marked with the tag `note: codenames` to post your suggestions. After the issue is closed, further suggestions will not be accepted. Enjoy bikeshedding!
 
 [is]: https://github.com/ebkalderon/amethyst/issues?q=is%3Aissue+label%3A%22note%3A%20codename%22
 
