@@ -17,8 +17,8 @@ The current release series is 0.2.X "Explosive Cleric".
 * [amethyst][am] - The game engine code itself
 * [amethyst_tools][at] - Command-line tools to help manage game projects
 
-[am]: https://crates.io/crates/amethyst/
-[at]: https://crates.io/crates/amethyst_tools/
+[am]: https://github.com/ebkalderon/amethyst/
+[at]: https://github.com/ebkalderon/amethyst_tools/
 
 ### Design Documents
 
