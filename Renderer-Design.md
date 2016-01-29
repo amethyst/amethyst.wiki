@@ -10,6 +10,12 @@ Amethyst.
 * Design a simple and high-level submission format. Clients should never
   directly alter low-level GPU state in code.
   * Frames, objects, and lights.
+* Develop an API-agnostic intermediate representation that is easy to serialize
+  and de-serialized.
+  * Can be used for remote tool slaving. For example, you could place a frontend
+    on your development machine and have backends on your testbed machine, phone,
+    game console, etc. As you make changes on your development box, you can
+    preview the output on all of your target devices.
 * Embrace data-driven design from the start.
   * No rendering approach built in, users load it in as a data structure.
   * Objects, lights, and render paths should be easy to serialize and
@@ -47,9 +53,9 @@ Amethyst.
     most suitable to their application, whether that be in an external file or
     hard-coded in Rust.
 
-## High-Level Design
+## Initial Design
 
-The final design loosely resembles the approach used by [Bitsquid][bs] (now
+The preliminary design loosely resembles the approach used by [Bitsquid][bs] (now
 Autodesk Stingray), the [Oxide Engine][oe], and [id Tech 4][it]. There are three
 main parts:
 
@@ -66,44 +72,15 @@ main parts:
      must take in order to render a single `Frame`.
    * Essentially stateless draw calls. Similar to command buffers in Vulkan, but
      API-agnostic.
+   * Allows for network transparency, remote tool slaving, and demo record/replay.
 3. Backend
    * Translates the IR received from the frontend into low-level API calls.
    * One backend for each target API.
    * Backends are selected by users at compile time. For the sake of runtime
      overhead and stability, dynamic switching of backends is not supported.
 
-![Overall](http://ebkalderon.github.io/amethyst/images/renderer_overall.png)
+### Draft 0
+![Draft 0](http://ebkalderon.github.io/amethyst/images/design/renderer_0.png)
 
-## Example Usage
-
-```rust
-//! This is a dummy program making direct use of the renderer.
-
-extern crate amethyst_renderer;
-extern crate amethyst_renderergl;
-
-use amethyst_renderer::*;
-use amethyst_renderergl::GlBackend;
-
-fn main() {
-    // Describe the buffers, shaders, etc. to be loaded.
-    let resources = Resources { .. };
-
-    // Describe our render path, e.g. forward, deferred, depth pre-pass, etc.
-    let mut example = RenderPath { ... };
-
-    // Initialize the renderer with our choice of backend and render path.
-    let mut frontend = Frontend::new(GlBackend, example);
-
-    // Load our GPU resources and get resource handles back.
-    let mut handles = frontend.load_resources(resources);
-
-    loop {
-        // Collect all data needed for rendering.
-        let mut frame = Frame { ... };
-
-        // Draw!
-        frontend.draw(frame);
-    }
-}
-```
+### Draft 1
+![Draft 1](http://ebkalderon.github.io/amethyst/images/design/renderer_1.png)
