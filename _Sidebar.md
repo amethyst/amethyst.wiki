@@ -37,6 +37,8 @@
 
 **Development**
 
+* [Codenames][cn]
 * [Roadmap][rm]
 
+[cn]: https://github.com/ebkalderon/amethyst/wiki/Codenames
 [rm]: https://github.com/ebkalderon/amethyst/wiki/Roadmap
