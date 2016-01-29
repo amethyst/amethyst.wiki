@@ -6,12 +6,7 @@ Every major release of Amethyst is given a unique codename, signifying some sort
 
 ## Naming Scheme
 
-The project enforces a consistent naming scheme, whose format is as follows:
-
-1. Random adjective
-2. Random noun
-
-The theme we are aiming for is nonsensical, bizarre, and subtly absurd.
+The project enforces a consistent naming scheme, whose format is: *[random adjective]* *[random noun]*. The general theme we are aiming for is nonsensical, bizarre, and subtly absurd.
 
 > Note: Vulgar, repulsive, or discriminatory terms of any kind are **prohibited** and will not be accepted as suggestions! However, double entendres will be permitted given funny enough wordplay.
 
