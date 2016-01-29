@@ -1,3 +1,5 @@
+> The current release series is 0.2.X "Explosive Cleric"
+
 Welcome to the Amethyst wiki! This wiki is still being built, so some things may be missing or incomplete. If you have any questions, please [ask them on Gitter][gi].
 
 [gi]: https://gitter.im/ebkalderon/amethyst
