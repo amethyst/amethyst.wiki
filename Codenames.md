@@ -4,6 +4,10 @@ Every major release of Amethyst is given a unique codename, signifying some sort
 
 [sv]: http://semver.org/
 
+Please see the [relevant issues on our tracker][is] marked with the tag `note: codenames` to post your suggestions. Enjoy bikeshedding!
+
+[is]: https://github.com/ebkalderon/amethyst/issues?q=is%3Aissue+label%3A%22note%3A%20codename%22
+
 ## Naming Scheme
 
 The project enforces a consistent naming scheme, whose format is: *[random adjective]* *[random noun]*. The general theme we are aiming for is nonsensical, bizarre, and subtly absurd.
