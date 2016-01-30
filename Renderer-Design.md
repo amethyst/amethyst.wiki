@@ -84,3 +84,6 @@ main parts:
 
 ### Draft 1
 ![Draft 1](http://ebkalderon.github.io/amethyst/images/design/renderer_1.png)
+
+### Draft 1.5
+![Draft 1.5](http://ebkalderon.github.io/amethyst/images/design/renderer_1.5.png)
