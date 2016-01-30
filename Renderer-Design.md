@@ -80,10 +80,13 @@ main parts:
      overhead and stability, dynamic switching of backends is not supported.
 
 ### Draft 0
+Rough high-level pipeline design.
 ![Draft 0](http://ebkalderon.github.io/amethyst/images/design/renderer_0.png)
 
 ### Draft 1
+Tweak IR design, describe renderer pipeline stages, add parallelism and network-transparent tool slaving.
 ![Draft 1](http://ebkalderon.github.io/amethyst/images/design/renderer_1.png)
 
 ### Draft 1.5
+Describe meanings of arrows in diagram.
 ![Draft 1.5](http://ebkalderon.github.io/amethyst/images/design/renderer_1.5.png)
