@@ -1,3 +1,5 @@
+> Note: The thread-safe ECS design is experiencing heavy churn. See [engine issue #10](https://github.com/ebkalderon/amethyst/issues/10) for the current status.
+
 Under the ECS architecture, the game engine has very little built-in functionality on its own. Most of the code resides in *systems*, or modules that dynamically slot into the engine before the game's initialization. These systems process batches of components, and execute various actions in parallel (tasks) based upon them.
 
 Some examples of useful systems include:
