@@ -30,7 +30,7 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 
 * Engine
   * [Game State Machine][gs]
-  * Entities/Components 
+  * [Entities and Components][ec]
   * [Systems][sy]
     * [Configuration][cf]
   * [Project Structure][ps]
@@ -39,6 +39,7 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
   * [CLI][ct]
 
 [gs]: https://github.com/ebkalderon/amethyst/wiki/Game-State-Machine-Design
+[ec]: https://github.com/ebkalderon/amethyst/wiki/Entities-and-Components
 [sy]: https://github.com/ebkalderon/amethyst/wiki/Systems-Design
 [cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
