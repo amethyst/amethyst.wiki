@@ -20,7 +20,7 @@
 
 * Engine
   * [Game State Machine][gs]
-  * Entities/Components
+  * [Entities and Components][ec]
   * [Systems][sy]
     * [Configuration][cf]
   * [Project Structure][ps]
@@ -29,6 +29,7 @@
   * [CLI][ct]
 
 [gs]: https://github.com/ebkalderon/amethyst/wiki/Game-State-Machine-Design
+[ec]: https://github.com/ebkalderon/amethyst/wiki/Entities-and-Components
 [sy]: https://github.com/ebkalderon/amethyst/wiki/Systems-Design
 [cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
