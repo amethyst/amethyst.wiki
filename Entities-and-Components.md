@@ -13,10 +13,10 @@ fn main () {
     sim.add_processor(Physics::new());
 
     // Alternatively, use a builder pattern.
-    sim = ecs::SimBuilder::new()
+    sim = ecs::Simulation::build()
                           .with(Rendering::new())
                           .with(Physics::new())
-                          .build()
+                          .done()
                           .expect("Could not initialize simulation!");
 
     let ent = world.create_entity();
@@ -24,11 +24,10 @@ fn main () {
     world.insert_component(ent, RigidBody {...});
 
     // Likewise, you can use a builder pattern.
-    ent = ecs::EntityBuilder::new(&mut world)
-                             .with(Mesh {...})
-                             .with(RigidBody {...})
-                             .build()
-                             .unwrap();
+    ent = world.build_entity()
+               .with(Mesh {...})
+               .with(RigidBody {...})
+               .done();
 
     loop {
         let dt = get_delta_time_from_somewhere();
