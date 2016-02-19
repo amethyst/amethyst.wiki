@@ -28,7 +28,7 @@ These pages describe the overall design for Amethyst going forward. Anyone willi
 
 Amethyst's overall design is very much in a nebulous state right now, but you can peek at the details if you're interested in what it could become.
 
-** Engine
+* Engine
   * [Game State Machine][gs]
   * [ECS Design][ed]
     * [Entities and Components][ec]
