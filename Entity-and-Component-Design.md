@@ -1,38 +1,9 @@
+## Goals
+
+* TODO
+
+## Non-Goals
+
+* TODO
+
 ## Tentative Design
-
-```rust
-extern crate amethyst_ecs;
-use amethyst_ecs as ecs;
-
-// Define your components.
-// Define your processors.
-
-fn main () {
-    let mut world = ecs::World::new();
-    let mut sim = ecs::Simulation::new();
-    sim.add_processor(Rendering::new());
-    sim.add_processor(Physics::new());
-
-    // Alternatively, use a builder pattern.
-    let (mut sim, errs) = ecs::Simulation::build()
-                              .with(Rendering::new())
-                              .with(Physics::new())
-                              .done()
-
-    let ent = world.create_entity();
-    world.insert_component(ent, Mesh {...});
-    world.insert_component(ent, RigidBody {...});
-
-    // Likewise, you can use a builder pattern.
-    ent = world.build_entity()
-               .with(Mesh {...})
-               .with(RigidBody {...})
-               .done();
-
-    loop {
-        let dt = get_delta_time_from_somewhere();
-        // Extra game logic here.
-        world = sim.step(world, dt);
-    }
-}
-```
