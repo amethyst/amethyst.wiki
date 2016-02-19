@@ -13,11 +13,10 @@ fn main () {
     sim.add_processor(Physics::new());
 
     // Alternatively, use a builder pattern.
-    sim = ecs::Simulation::build()
-                          .with(Rendering::new())
-                          .with(Physics::new())
-                          .done()
-                          .expect("Could not initialize simulation!");
+    let (mut sim, errs) = ecs::Simulation::build()
+                              .with(Rendering::new())
+                              .with(Physics::new())
+                              .done()
 
     let ent = world.create_entity();
     world.insert_component(ent, Mesh {...});
