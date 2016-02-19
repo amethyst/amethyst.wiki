@@ -20,19 +20,21 @@
 
 * Engine
   * [Game State Machine][gs]
-  * [Entities and Components][ec]
-  * [Systems][sy]
-    * [Configuration][cf]
+  * [ECS Design][ed]
+    * [Entities and Components][ec]
+    * [Systems][sy]
   * [Project Structure][ps]
+    * [Configuration][cf]
 * [Renderer][re]
 * Tooling
   * [CLI][ct]
 
 [gs]: https://github.com/ebkalderon/amethyst/wiki/Game-State-Machine-Design
-[ec]: https://github.com/ebkalderon/amethyst/wiki/Entities-and-Components
+[ed]: https://github.com/ebkalderon/amethyst/wiki/ECS-Design
+[ec]: https://github.com/ebkalderon/amethyst/wiki/Entity-and-Component-Design
 [sy]: https://github.com/ebkalderon/amethyst/wiki/Systems-Design
-[cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
+[cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [re]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
 [ct]: https://github.com/ebkalderon/amethyst/wiki/CLI-Tool-Design
 
