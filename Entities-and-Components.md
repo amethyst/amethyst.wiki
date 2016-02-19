@@ -4,6 +4,7 @@
 extern crate amethyst_ecs;
 use amethyst_ecs as ecs;
 
+// Define your components.
 // Define your processors.
 
 fn main () {
