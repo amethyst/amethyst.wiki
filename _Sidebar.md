@@ -22,7 +22,7 @@
   * [Game State Machine][gs]
   * [ECS Design][ed]
     * [Entities and Components][ec]
-    * [Systems][sy]
+    * [Processors][pr]
   * [Project Structure][ps]
     * [Configuration][cf]
 * [Renderer][re]
@@ -32,7 +32,7 @@
 [gs]: https://github.com/ebkalderon/amethyst/wiki/Game-State-Machine-Design
 [ed]: https://github.com/ebkalderon/amethyst/wiki/ECS-Design
 [ec]: https://github.com/ebkalderon/amethyst/wiki/Entity-and-Component-Design
-[sy]: https://github.com/ebkalderon/amethyst/wiki/Systems-Design
+[pr]: https://github.com/ebkalderon/amethyst/wiki/Processor-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
 [re]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
