@@ -1,3 +1,5 @@
+> Note: The parallel renderer design is experiencing heavy churn. See [engine issue #19](https://github.com/ebkalderon/amethyst/issues/19) for the current status.
+
 Central to a visually impressive game is a powerful renderer. The document below
 describes the design decisions behind the rendering engine developed for
 Amethyst.
