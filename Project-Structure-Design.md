@@ -20,17 +20,17 @@ The most basic Amethyst project should look like this:
     * input.yml (Input key bindings)
   * Cargo.toml (Cargo dependencies file)
 
-## Optional System Expansions
+## Optional Processor Expansions
 
-Adding more engine systems (first- or third-party) to your Amethyst game project may add more files/folders to the project's resources hierarchy.
+Adding more engine processors (first- or third-party) to your Amethyst game project may add more files/folders to the project's resources hierarchy.
 
-### Audio System
+### Audio
 
 * **resources**
   * **music** (Long-running music soundtracks, encoded as *.ogg Vorbis files)
   * **sounds** (Your game audio clips, encoded as *.ogg Vorbis files)
 
-### Rendering System
+### Rendering
 
 * **resources**
   * **materials** (Shaders and associated metadata)
@@ -38,12 +38,12 @@ Adding more engine systems (first- or third-party) to your Amethyst game project
   * **textures** (Raw image texture files)
   * renderer.yml (Render pipeline(s) configuration file)
 
-### Scripting System
+### Scripting
 
 * **resources**
   * **scripts** (Game logic scripts written in Ruby, saved as *.rb files)
 
-### UI System
+### UI
 
 * **resources**
   * **ui** (Your user interfaces written in HTML5/CSS3)
