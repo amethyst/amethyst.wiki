@@ -90,3 +90,7 @@ Tweak IR design, describe renderer pipeline stages, add parallelism and network-
 ### Draft 1.5
 Describe meanings of arrows in diagram.
 ![Draft 1.5](http://ebkalderon.github.io/amethyst/images/design/renderer_1.5.png)
+
+### Draft 2
+Remove IR entirely, will perform tool slaving at the state-machine/ECS level. Add streamed resource queue
+![Draft 2](http://ebkalderon.github.io/amethyst/images/design/renderer_2.png)
