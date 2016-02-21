@@ -41,36 +41,47 @@ A new configuration file called `renderer.yml` is required. Below is a mockup:
 
 ```yaml
 ---
+pipeline: deferred
+
 targets:
-    - name: position
-    - name: normal
-    - name: diffuse
-    - name: specular
-    - name: depth
-      format: DEPTH24_STENCIL8
+    - name: gbuffer
+      format: RGBA16F
+      color_buffers: 3
+      depth_buffer: true
+    - name: result
+      format: RGBA16F
+      color_buffers: 3
+      depth_buffer: false
 
-passes:
-    objects:
-        shader: objects
-        targets:
-            COLOR_ATTACHMENT0: position
-            COLOR_ATTACHMENT1: normal
-            COLOR_ATTACHMENT2: diffuse
-            COLOR_ATTACHMENT3: specular
-            DEPTH_STENCIL_ATTACHMENT: depth
-        depth_enabled: true
-        clear_color: [0.0, 0.0, 0.0, 0.0]
-        stencil: [ALWAYS, 1, REPLACE]
-        draw: OBJECTS
-
-    screen:
-        shader: screen
-        draw: SCREEN
-
-pipelines:
-    basic:
-        - objects
-        - screen
+stages:
+    - geometry:
+        - use_target: gbuffer
+        - clear_target:
+              buffers: all
+              value: [1.0, 1.0, 1.0, 0.0]
+        - draw_geometry:
+              shader: gbuffer
+    - lighting:
+        - clear_target:
+              buffers: color
+        - bind_buffer:
+              target: gbuffer
+              texture_unit: 9
+              buffer: 0
+        - bind_buffer:
+              target: gbuffer
+              texture_unit: 10
+              buffer: 1
+        - bind_buffer:
+              target: gbuffer
+              texture_unit: 11
+              buffer: 2
+        - light_loop_deferred
+    - postproc:
+        - apply_effect:
+              shader: bloom
+              target: result
+        - fullscreen_quad: result
 ```
 
 #### UI
