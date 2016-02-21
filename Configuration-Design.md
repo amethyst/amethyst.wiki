@@ -37,12 +37,10 @@ rendering:
     vsync: false
 ```
 
-A new configuration file called `renderer.yml` is required. Below is a mockup:
+A new folder called `pipelines ` is createdr. Each YAML file in this folder defines a single pipeline. Simple presets for a forward and a deferred pipeline are included by default. Below is a mockup of the `deferred.yml` file:
 
 ```yaml
 ---
-pipeline: deferred
-
 targets:
     - name: gbuffer
       format: RGBA16F
