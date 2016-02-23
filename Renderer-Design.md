@@ -12,12 +12,6 @@ Amethyst.
 * Design a simple and high-level submission format. Clients should never
   directly alter low-level GPU state in code.
   * Frames, objects, and lights.
-* Develop an intermediate representation that is easy to serialize
-  and de-serialize.
-  * Can be used for remote tool slaving. For example, you could place a frontend
-    on your development machine and have backends on your testbed machine, phone,
-    game console, etc. As you make changes on your development box, you can
-    preview the output on all of your target devices.
 * Embrace data-driven design from the start.
   * No rendering approach built in, users load it in as a data structure.
   * Objects, lights, and render paths should be easy to serialize and
@@ -55,10 +49,10 @@ Amethyst.
     most suitable to their application, whether that be in an external file or
     hard-coded in Rust.
 
-## Initial Design
+## Design
 
 The preliminary design loosely resembles the approach used by [Bitsquid][bs] (now
-Autodesk Stingray), the [Oxide Engine][oe], and [id Tech 4][it]. There are three
+Autodesk Stingray), the [Oxide Engine][oe], and [id Tech 4][it]. There are two
 main parts:
 
 [bs]: http://bitsquid.blogspot.com/2009/10/parallel-rendering.html
@@ -66,20 +60,30 @@ main parts:
 [it]: http://fabiensanglard.net/doom3/renderer.php
 
 1. Frontend
-   * Loads a `RenderPath` structure upon initialization. Uses it at runtime to
-     convert a given `Frame` into an intermediate representation (IR).
-   * Sorts the IR to minimize redundant state changes.
-2. Intermediate Representation
-   * A set of data structures that represent the high-level actions that the GPU
-     must take in order to render a single `Frame`.
-   * Essentially stateless draw calls. Similar to command buffers in Vulkan, but
-     API-agnostic.
-   * Allows for network transparency, remote tool slaving, and demo record/replay.
-3. Backend
-   * Translates the IR received from the frontend into low-level API calls.
-   * One backend for each target API.
-   * Backends are selected by users at compile time. For the sake of runtime
-     overhead and stability, dynamic switching of backends is not supported.
+   * Loads a `Pipeline` structure upon initialization. It contains:
+     * Render target descriptions (i.e. debug name, format, attachments).
+     * Discrete rendering stages, such as "use target", "apply post-effect", or "draw fullscreen quad".
+   * Accepts a `Frame` structure at every tick of the game loop. It contains:
+     * A description of each object and which layer it belongs to:
+       * Lights
+       * Meshes
+       * Particle emitters
+       * etc.
+     * Some per-frame data, namely uniform values.
+   * Using fork-join data parallelism, converts the contents of the given `Frame` into a set of [GFX command buffers](http://gfx-rs.github.io/gfx/gfx_device_gl/command/struct.CommandBuffer.html).
+     * Each buffer contains the instructions necessary to process a single layer's worth of data, and is paired with its corresponding layer ID like this: `(Layer, CommandBuffer<Resources>)`
+   * Submits this data to the backend.
+2. Backend
+   * Manages GPU resources and hands out handles to the user.
+   * Consumes a batch of layer-tagged command buffers and executes them in the correct order.
+
+## Current Design
+
+### Draft 2
+Remove IR entirely, will perform tool slaving at the state-machine/ECS level. Add streamed resource queue.
+![Draft 2](http://ebkalderon.github.io/amethyst/images/design/renderer_2.png)
+
+## Older Designs
 
 ### Draft 0
 Rough high-level pipeline design.
@@ -92,7 +96,3 @@ Tweak IR design, describe renderer pipeline stages, add parallelism and network-
 ### Draft 1.5
 Describe meanings of arrows in diagram.
 ![Draft 1.5](http://ebkalderon.github.io/amethyst/images/design/renderer_1.5.png)
-
-### Draft 2
-Remove IR entirely, will perform tool slaving at the state-machine/ECS level. Add streamed resource queue.
-![Draft 2](http://ebkalderon.github.io/amethyst/images/design/renderer_2.png)
