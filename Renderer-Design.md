@@ -77,13 +77,15 @@ main parts:
    * Manages GPU resources and hands out handles to the user.
    * Consumes a batch of layer-tagged command buffers and executes them in the correct order.
 
-## Current Design
+## Current Diagrams
 
 ### Draft 2
-Remove IR entirely, will perform tool slaving at the state-machine/ECS level. Add streamed resource queue.
+Remove IR entirely, will perform tool slaving [at the state-machine/ECS level][ts]. Add streamed resource queue.
 ![Draft 2](http://ebkalderon.github.io/amethyst/images/design/renderer_2.png)
 
-## Older Designs
+[ts]: https://github.com/ebkalderon/amethyst/issues/19#issuecomment-186502661
+
+## Older Diagrams
 
 ### Draft 0
 Rough high-level pipeline design.
