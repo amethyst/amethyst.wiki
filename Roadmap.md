@@ -1,9 +1,3 @@
-Amethyst follows the Semantic Versioning standard as best it can. For those unfamiliar with this strategy, see [this page][sv]. Since this project is only in its 0.X.Y series, the overall API cannot be considered stable. Expect some breakage when upgrading from version to version.
-
-[sv]: http://semver.org/
-
-> Note: The 0.1.X releases are kind of botched from a semantic versioning perspective. After 0.2.0, Amethyst will adhere more strictly to the standard. Code names will be attached to each major version, not minor.
-
 ## Goals
 
 ### Version 0.X.Y "Explosive Cleric"
