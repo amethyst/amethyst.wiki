@@ -25,7 +25,7 @@
     * [Processors][pr]
   * [Project Structure][ps]
     * [Configuration][cf]
-* [Renderer][re]
+* [Renderer][rd]
 * Tooling
   * [CLI][ct]
 
@@ -35,13 +35,15 @@
 [pr]: https://github.com/ebkalderon/amethyst/wiki/Processor-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
-[re]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
+[rd]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
 [ct]: https://github.com/ebkalderon/amethyst/wiki/CLI-Tool-Design
 
 **Development**
 
 * [Codenames][cn]
+* [Releases][re]
 * [Roadmap][rm]
 
 [cn]: https://github.com/ebkalderon/amethyst/wiki/Codenames
+[re]: https://github.com/ebkalderon/amethyst/wiki/Releases
 [rm]: https://github.com/ebkalderon/amethyst/wiki/Roadmap
