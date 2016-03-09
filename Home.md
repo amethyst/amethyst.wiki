@@ -35,7 +35,7 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
     * [Processors][pr]
   * [Project Structure][ps]
     * [Configuration][cf]
-* [Renderer][re]
+* [Renderer][rd]
 * Tooling
   * [CLI][ct]
 
@@ -45,18 +45,20 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 [pr]: https://github.com/ebkalderon/amethyst/wiki/Processor-Design
 [ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
-[re]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
+[rd]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
 [ct]: https://github.com/ebkalderon/amethyst/wiki/CLI-Tool-Design
 
 ### Development
 
 * [Codenames][cn]
+* [Releases][re]
 * [Roadmap][rm]
 * Open Issues
   * [Amethyst Tracker][i1]
   * [Amethyst Tools Tracker][i2]
 
 [cn]: https://github.com/ebkalderon/amethyst/wiki/Codenames
+[re]: https://github.com/ebkalderon/amethyst/wiki/Releases
 [rm]: https://github.com/ebkalderon/amethyst/wiki/Roadmap
 [i1]: https://github.com/ebkalderon/amethyst/issues
 [i2]: https://github.com/ebkalderon/amethyst_cli/issues
