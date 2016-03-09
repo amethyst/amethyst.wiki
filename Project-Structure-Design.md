@@ -35,8 +35,8 @@ Adding more engine processors (first- or third-party) to your Amethyst game proj
 * **resources**
   * **materials** (Shaders and associated metadata)
   * **meshes** (Raw 3D mesh files)
+  * **pipelines** (Render pipeline configuration files)
   * **textures** (Raw image texture files)
-  * renderer.yml (Render pipeline(s) configuration file)
 
 #### Scripting
 
