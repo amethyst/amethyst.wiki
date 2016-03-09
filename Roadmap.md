@@ -1,5 +1,3 @@
-## Goals
-
 ### Version 0.X.Y "Explosive Cleric"
 
 * [x] Repository Changes
