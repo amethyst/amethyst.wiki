@@ -64,7 +64,7 @@ audio:
 
 ```yaml
 rendering:
-    pipeline: basic
+    pipeline: forward
     vsync: false
 ```
 
