@@ -4,9 +4,9 @@
 * [Amethyst Book][ab]
 * [API Reference][ar]
 
-[ho]: https://github.com/ebkalderon/amethyst/wiki
-[ab]: http://ebkalderon.github.io/amethyst/
-[ar]: http://ebkalderon.github.io/amethyst/doc/amethyst/index.html
+[ho]: https://github.com/amethyst/amethyst/wiki
+[ab]: https://www.amethyst.rs/book/
+[ar]: https://www.amethyst.rs/doc/amethyst/index.html
 
 **Package List**
 
@@ -29,12 +29,12 @@
 * Tooling
   * [CLI][ct]
 
-[gs]: https://github.com/ebkalderon/amethyst/wiki/Game-State-Machine-Design
-[ed]: https://github.com/ebkalderon/amethyst/wiki/ECS-Design
-[ec]: https://github.com/ebkalderon/amethyst/wiki/Entity-and-Component-Design
-[pr]: https://github.com/ebkalderon/amethyst/wiki/Processor-Design
-[ps]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
-[cf]: https://github.com/ebkalderon/amethyst/wiki/Configuration-Design
+[gs]: https://github.com/amethyst/amethyst/wiki/Game-State-Machine-Design
+[ed]: https://github.com/amethyst/amethyst/wiki/ECS-Design
+[ec]: https://github.com/amethyst/amethyst/wiki/Entity-and-Component-Design
+[pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
+[ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
+[cf]: https://github.com/amethyst/amethyst/wiki/Configuration-Design
 [rd]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
 [ct]: https://github.com/ebkalderon/amethyst/wiki/CLI-Tool-Design
 
@@ -44,6 +44,6 @@
 * [Releases][re]
 * [Roadmap][rm]
 
-[cn]: https://github.com/ebkalderon/amethyst/wiki/Codenames
-[re]: https://github.com/ebkalderon/amethyst/wiki/Releases
-[rm]: https://github.com/ebkalderon/amethyst/wiki/Roadmap
+[cn]: https://github.com/amethyst/amethyst/wiki/Codenames
+[re]: https://github.com/amethyst/amethyst/wiki/Releases
+[rm]: https://github.com/amethyst/amethyst/wiki/Roadmap
