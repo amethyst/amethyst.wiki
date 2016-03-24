@@ -4,7 +4,7 @@ However, the game developer gains much more in terms of flexibility (the game pr
 
 > Note: The creation, iteration, and deployment of Amethyst game projects can be done easily with the [CLI tool][ct].
 
-[ct]: https://github.com/ebkalderon/amethyst/wiki/CLI-Tool-Design
+[ct]: https://github.com/amethyst/amethyst/wiki/CLI-Tool-Design
 
 ## Minimal Project Hierarchy
 
