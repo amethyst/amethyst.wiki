@@ -12,4 +12,4 @@ New functionality or improvement that doesn't disrupt existing users | Toolchain
 Bugfix that doesn't disrupt existing users | Engine | Increment **patch** version number for that specific crate and crates that depend on it. | Update the change logs and manifests for that crate and those that depend on it. Confirm each tool's integration tests pass. Push engine packages to Crates.io. Do not update the toolchain crates at all.
 Bugfix that doesn't disrupt existing users | Toolchain | Increment **patch** version number for the toolchain. | Update the change log and manifests for tools. Confirm each tool's integration tests pass. Push toolchain to Crates.io. Do not update the engine crates at all.
 
-[cn]: https://github.com/ebkalderon/amethyst/wiki/Codenames
+[cn]: https://github.com/amethyst/amethyst/wiki/Codenames
