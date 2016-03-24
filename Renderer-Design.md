@@ -1,4 +1,4 @@
-> Note: The parallel renderer design is experiencing heavy churn. See [engine issue #19](https://github.com/ebkalderon/amethyst/issues/19) for the current status.
+> Note: The parallel renderer design is experiencing heavy churn. See [engine issue #19](https://github.com/amethyst/amethyst/issues/19) for the current status.
 
 Central to a visually impressive game is a powerful renderer. The document below
 describes the design decisions behind the rendering engine developed for
@@ -81,20 +81,20 @@ main parts:
 
 ### Draft 2
 Remove IR entirely, will perform tool slaving [at the state-machine/ECS level][ts]. Add streamed resource queue.
-![Draft 2](http://ebkalderon.github.io/amethyst/images/design/renderer_2.png)
+![Draft 2](https://github.com/amethyst/amethyst/tree/master/book/images/design/renderer_2.png)
 
-[ts]: https://github.com/ebkalderon/amethyst/issues/19#issuecomment-186502661
+[ts]: https://github.com/amethyst/amethyst/issues/19#issuecomment-186502661
 
 ## Older Diagrams
 
 ### Draft 0
 Rough high-level pipeline design.
-![Draft 0](http://ebkalderon.github.io/amethyst/images/design/renderer_0.png)
+![Draft 0](https://github.com/amethyst/amethyst/tree/master/book/images/design/renderer_0.png)
 
 ### Draft 1
 Tweak IR design, describe renderer pipeline stages, add parallelism and network-transparent tool slaving.
-![Draft 1](http://ebkalderon.github.io/amethyst/images/design/renderer_1.png)
+![Draft 1](https://github.com/amethyst/amethyst/tree/master/book/images/design/renderer_1.png)
 
 ### Draft 1.5
 Describe meanings of arrows in diagram.
-![Draft 1.5](http://ebkalderon.github.io/amethyst/images/design/renderer_1.5.png)
+![Draft 1.5](https://github.com/amethyst/amethyst/tree/master/book/images/design/renderer_1.5.png)
