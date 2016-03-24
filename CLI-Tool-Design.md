@@ -1,8 +1,8 @@
 The development of an Amethyst project can be further automated by installing a crate called `amethyst_tools`. In it, a command-line tool simply called `amethyst` will be provided, which lets you create, edit, and publish game projects. This tool acts as a special frontend of sorts for Rust's Cargo package manager, creating the [resources structure][rs] and adding/removing Cargo dependencies for you.
 
-Here is the link to the WIP implementation of this design: https://github.com/ebkalderon/amethyst_tools/tree/master/src/cli/
+See the living implementation of this design at [amethyst_tools](https://github.com/amethyst/tools/tree/master/src/cli/).
 
-[rs]: https://github.com/ebkalderon/amethyst/wiki/Project-Structure-Design
+[rs]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 
 ## Tentative Design
 
