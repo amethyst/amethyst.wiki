@@ -4,7 +4,7 @@ Every major release of Amethyst is given a unique codename, signifying some sort
 
 Please see the [relevant issues on our tracker][is] marked with the tag `note: codenames` to post your suggestions. After the issue is closed, further suggestions will not be accepted. Enjoy bikeshedding!
 
-[is]: https://github.com/ebkalderon/amethyst/issues?q=is%3Aissue+label%3A%22note%3A%20codename%22
+[is]: https://github.com/amethyst/amethyst/issues?q=is%3Aissue+label%3A%22note%3A%20codename%22
 
 ## Naming Scheme
 
