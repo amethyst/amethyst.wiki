@@ -54,11 +54,13 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 * [Releases][re]
 * [Roadmap][rm]
 * Open Issues
-  * [Amethyst Tracker][i1]
-  * [Amethyst Tools Tracker][i2]
+  * [Engine Tracker][ei]
+  * [Tools Tracker][ti]
+  * [Website Tracker][wi]
 
 [cn]: https://github.com/amethyst/amethyst/wiki/Codenames
 [re]: https://github.com/amethyst/amethyst/wiki/Releases
 [rm]: https://github.com/amethyst/amethyst/wiki/Roadmap
-[i1]: https://github.com/amethyst/amethyst/issues
-[i2]: https://github.com/amethyst/amethyst_cli/issues
+[ei]: https://github.com/amethyst/amethyst/issues
+[ti]: https://github.com/amethyst/tools/issues
+[wi]: https://github.com/amethyst/website/issues
