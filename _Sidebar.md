@@ -35,8 +35,8 @@
 [pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
 [ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/amethyst/amethyst/wiki/Configuration-Design
-[rd]: https://github.com/ebkalderon/amethyst/wiki/Renderer-Design
-[ct]: https://github.com/ebkalderon/amethyst/wiki/CLI-Tool-Design
+[rd]: https://github.com/amethyst/amethyst/wiki/Renderer-Design
+[ct]: https://github.com/amethyst/amethyst/wiki/CLI-Tool-Design
 
 **Development**
 
