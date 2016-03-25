@@ -9,3 +9,5 @@
 * TODO
 
 ## Tentative Design
+
+See [this excellent writeup](https://gist.github.com/kvark/168b132818aa6f6ef4db) of our discussions written by @kvark.
