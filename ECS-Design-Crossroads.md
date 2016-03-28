@@ -1,7 +1,7 @@
 ### Target requirements
-  1. Access to deleted/non-existing components should be prevented at compile time.
-  2. Typical systems should access the data efficiently in a hardware-friendly manner.
-  3. Non-conflicting systems should be able to work independently in parallel.
+  - Access to deleted/non-existing components should be prevented at compile time.
+  - Typical systems should access the data efficiently in a hardware-friendly manner.
+  - Non-conflicting systems should be able to work independently in parallel.
 
 ### Decision points
 #### Component updates
