@@ -59,7 +59,3 @@ fn main () {
     }
 }
 ```
-
-```rust
-wetpain?
-```
