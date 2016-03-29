@@ -2,6 +2,7 @@
   - Access to deleted/non-existing components should be prevented at compile time.
   - Typical systems should access the data efficiently in a hardware-friendly manner.
   - Non-conflicting systems should be able to work independently in parallel.
+  - Component storage should be abstract for each component, allowing some of them to use vectors, trees, hashmaps, or something else entirely.
 
 ### Decision points
 #### Component updates
