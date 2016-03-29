@@ -17,6 +17,9 @@
   3. **World copy**
     - speed: can be expensive to copy
     - latency
+  4. **Message passing**
+    - speed/latency: messages are not instant
+    - storage: actors require encapsulation, which is not cache-friendly
 
 Partial mixes are possible, like: in-place for modification, and changesets for adding new entities or removing existing ones.
 Concerns:
