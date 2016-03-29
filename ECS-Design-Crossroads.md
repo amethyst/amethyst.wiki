@@ -27,6 +27,18 @@ Concerns:
   - Latency
   - Speed/performance
 
+#### Components storage
+  1. **Vector of components**
+    - cache-friendly
+    - allows quick direct access by the recycling part of an entity's ID
+    - has a size of a maximum amount of entities alive during the application's run
+  2. **HashMap**
+    - cache-unfriendly for linear iteration
+    - constant access time, but slower than vector
+    - more compact than vector
+
+These are not mutually exclusive, it is preferable to use different ways of storing components for different types (e.g. Vector for more common ones, such as Position and RenderData, and HashMap for more rarely used components).
+
 #### Entity representation
   1. **Pure ID** = `u64`, incremented for each new entity
     - no linear access possible
