@@ -81,7 +81,7 @@ main parts:
 
 ### Draft 2
 Remove IR entirely, will perform tool slaving [at the state-machine/ECS level][ts]. Add streamed resource queue.
-![Draft 2](https://github.com/amethyst/amethyst/tree/master/book/images/design/renderer_2.png)
+![Draft 2](https://raw.githubusercontent.com/amethyst/amethyst/master/book/images/design/renderer_2.png)
 
 [ts]: https://github.com/amethyst/amethyst/issues/19#issuecomment-186502661
 
@@ -89,12 +89,12 @@ Remove IR entirely, will perform tool slaving [at the state-machine/ECS level][t
 
 ### Draft 0
 Rough high-level pipeline design.
-![Draft 0](https://github.com/amethyst/amethyst/tree/master/book/images/design/renderer_0.png)
+![Draft 0](https://raw.githubusercontent.com/amethyst/amethyst/master/book/images/design/renderer_0.png)
 
 ### Draft 1
 Tweak IR design, describe renderer pipeline stages, add parallelism and network-transparent tool slaving.
-![Draft 1](https://github.com/amethyst/amethyst/tree/master/book/images/design/renderer_1.png)
+![Draft 1](https://raw.githubusercontent.com/amethyst/amethyst/master/book/images/design/renderer_1.png)
 
 ### Draft 1.5
 Describe meanings of arrows in diagram.
-![Draft 1.5](https://github.com/amethyst/amethyst/tree/master/book/images/design/renderer_1.5.png)
+![Draft 1.5](https://raw.githubusercontent.com/amethyst/amethyst/master/book/images/design/renderer_1.5.png)
