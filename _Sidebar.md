@@ -25,6 +25,7 @@
 * Engine
   * [Game State Machine][gs]
   * [ECS Design][ed]
+    * [Design Crossroads][ed2]
     * [Entities and Components][ec]
     * [Processors][pr]
   * [Project Structure][ps]
@@ -35,6 +36,7 @@
 
 [gs]: https://github.com/amethyst/amethyst/wiki/Game-State-Machine-Design
 [ed]: https://github.com/amethyst/amethyst/wiki/ECS-Design
+[ed2]: https://github.com/amethyst/amethyst/wiki/ECS-Design-Crossroads
 [ec]: https://github.com/amethyst/amethyst/wiki/Entity-and-Component-Design
 [pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
 [ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
