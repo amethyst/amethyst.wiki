@@ -17,4 +17,4 @@ The project enforces a consistent naming scheme, whose format is: *[random adjec
 Version | Codename
 --------|-------------------
 0.1.0   | "Uncanny Snow"
-0.2.X   | "Explosive Cleric"
+0.X.Y   | "Explosive Cleric"
