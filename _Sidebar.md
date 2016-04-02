@@ -53,3 +53,9 @@
 [cn]: https://github.com/amethyst/amethyst/wiki/Codenames
 [re]: https://github.com/amethyst/amethyst/wiki/Releases
 [rm]: https://github.com/amethyst/amethyst/wiki/Roadmap
+
+**Community**
+
+* [Other Game Engines in Rust][oe]
+
+[oe]: https://github.com/amethyst/amethyst/wiki/Other-Game-Engines-in-Rust
