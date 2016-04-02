@@ -1,6 +1,6 @@
 If you want to look for an alternative to Amethyst, these are the other projects in Rust you might be interested in:
 
-- [Piston](http://piston.rs/) by Sven Nilsen and company: vast collection of building blocks for the engine. Games: [Hematite](http://hematite.piston.rs/) and [many other](https://github.com/PistonDevelopers/piston/wiki/Games-Made-With-Piston).
+- [Piston](http://piston.rs/) by Sven Nilsen and company: vast collection of building blocks for the engine. Games: [Hematite](http://hematite.piston.rs/) and [many others](https://github.com/PistonDevelopers/piston/wiki/Games-Made-With-Piston).
 - (abandoned?) [Kiss3D](http://kiss3d.org/) by Sébastien Crozet: simple to use extensible game engine with integrated physics and OpenGL rendering. Apps: [Grow](https://github.com/jaredly/grow), [ParView](https://github.com/wackywendell/parview), [Space colonization](https://github.com/mneumann/space-colonization-rs)
 - (abandoned) [Claymore](https://github.com/kvark/claymore) by Dzmitry Malyshau: 3D engine based on high-level GFX libraries. Games: Claymore.
 - (abandoned) [Whiske-rs](https://github.com/whiske-rs/whiske) by Colin Sherratt: engine with parallel ECS, rendered with GFX
