@@ -2,7 +2,7 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 
 [gi]: https://gitter.im/amethyst/general
 
-The current release series is 0.2.X "Explosive Cleric".
+The current release series is 0.X.Y "Explosive Cleric".
 
 ### Basics
 
