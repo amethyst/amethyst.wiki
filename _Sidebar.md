@@ -11,9 +11,13 @@
 **Package List**
 
 * [amethyst][am]
+  * [amethyst_ecs][ae]
+  * [amethyst_renderer][ar]
 * [amethyst_tools][at]
 
 [am]: https://crates.io/crates/amethyst/
+[ae]: https://crates.io/crates/amethyst_ecs/
+[ar]: https://crates.io/crates/amethyst_renderer/
 [at]: https://crates.io/crates/amethyst_tools/
 
 **Design Documents**
