@@ -7,10 +7,10 @@ The current release series is 0.X.Y "Explosive Cleric".
 ### Basics
 
 * Game developers should read the [Amethyst Book][ab].
-* A crate-level API reference can be found [here][ar].
+* A crate-level API reference can be found [here][ad].
 
 [ab]: https://www.amethyst.rs/book/
-[ar]: https://www.amethyst.rs/doc/amethyst/
+[ad]: https://www.amethyst.rs/doc/amethyst/
 
 ### Package List
 
