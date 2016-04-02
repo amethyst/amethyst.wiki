@@ -72,8 +72,8 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 [ti]: https://github.com/amethyst/tools/issues
 [wi]: https://github.com/amethyst/website/issues
 
-## Game Development in Rust
+### Community
 
-* [Other Engines][oe]
+* [Other Game Engines in Rust][oe]
 
 [oe]: https://github.com/amethyst/amethyst/wiki/Other-Game-Engines-in-Rust
