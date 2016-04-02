@@ -2,11 +2,11 @@
 
 * [Home][ho]
 * [Amethyst Book][ab]
-* [API Reference][ar]
+* [API Reference][ad]
 
 [ho]: https://github.com/amethyst/amethyst/wiki
 [ab]: https://www.amethyst.rs/book/
-[ar]: https://www.amethyst.rs/doc/amethyst/index.html
+[ad]: https://www.amethyst.rs/doc/amethyst/index.html
 
 **Package List**
 
