@@ -1,7 +1,5 @@
 If you are looking for an alternative to Amethyst, these are some other Rust game engine projects you might be interested in:
 
-## Mature
-
 Maturity | Project Name | Author(s) | Description | Powers
 ---------|--------------|-----------|-------------|-------
 Stable | [Piston](http://piston.rs/) | Sven Nilsen, et al. | Vast collection of building blocks for making engines | [Hematite](http://hematite.piston.rs/), [many others](https://github.com/PistonDevelopers/piston/wiki/Games-Made-With-Piston)
