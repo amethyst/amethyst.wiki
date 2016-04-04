@@ -49,10 +49,12 @@
 * [Codenames][cn]
 * [Releases][re]
 * [Roadmap][rm]
+* [Workflow][wf]
 
 [cn]: https://github.com/amethyst/amethyst/wiki/Codenames
 [re]: https://github.com/amethyst/amethyst/wiki/Releases
 [rm]: https://github.com/amethyst/amethyst/wiki/Roadmap
+[wf]: https://github.com/amethyst/amethyst/wiki/Development-Workflow
 
 **Community**
 
