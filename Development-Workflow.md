@@ -2,7 +2,7 @@
 
 [co]: https://github.com/ebkalderon/amethyst/blob/master/CONTRIBUTING.md#pull-requests
 
-## Contributor Workflow
+## Contributors
 
 1. Fork the repository to your personal account and `git clone` it to your local machine.
 2. Switch to the appropriate branch:
@@ -11,7 +11,7 @@
 3. Commence hacking!
 4. Once you've committed your changes, submit a pull request.
 
-## Maintainer Workflow
+## Maintainers
 
 1. Accept the pull request. If it closes an issue, append to the commit message `Fix #__, #__`.
 2. Upon accepting the pull request into **develop**, decide [whether it warrants a new release][re].
