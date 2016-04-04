@@ -29,7 +29,7 @@
 5. Tag the new release.
    1. Go to `https://github.com/amethyst/${REPO}/releases` and click "Draft a new release".
    2. For the tag name, enter the updated version number prefixed with "v" (e.g. `v0.1`, `v1.2`).
-   3. For the release title, enter `Release: X.Y.Z` (e.g. `Release: 0.1` or `Release: 1.2`).
+   3. For the release title, enter `Release X.Y.Z` (e.g. `Release 0.1` or `Release 1.2`).
    4. Paste into the description the Markdown you added to the `CHANGELOG.md`.
    5. Submit.
 6. Switch to the **master** branch and publish the changed crates to Crates.io. Priority, from first to last:
