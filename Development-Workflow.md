@@ -14,7 +14,7 @@
 ## Maintainers
 
 1. Accept the pull request. If it closes an issue, append to the commit message `Fix #__, #__`.
-2. Upon accepting the pull request into **develop**, decide [whether it warrants a new release][re].
+2. Upon accepting the pull request, decide [whether it warrants a new release][re].
 3. If it does, prepare for a new release.
    1. If the pull request was against **develop**:
       1. Create a new **release-X.Y** branch.
