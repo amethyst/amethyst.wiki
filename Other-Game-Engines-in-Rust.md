@@ -1,7 +1,7 @@
 If you are looking for an alternative to Amethyst, these are some other Rust game engine projects you might be interested in:
 
-Maturity | Project Name | Author(s) | Description | Powers
----------|--------------|-----------|-------------|-------
+Maturity | Project Name | Author(s) | Description | Users
+---------|--------------|-----------|-------------|------
 Stable | [Piston](http://piston.rs/) | Sven Nilsen, et al. | Vast collection of building blocks for making engines | [Hematite](http://hematite.piston.rs/), [many others](https://github.com/PistonDevelopers/piston/wiki/Games-Made-With-Piston)
 Early Stages | [Anima](http://www.anima-engine.org/) | Dragoș Tiselice, et al. | Quirky performance oriented game engine | 
 Early Stages | [Amethyst](https://github.com/amethyst/amethyst) | Eyal Kalderon, et al. | Data-oriented game engine | 
