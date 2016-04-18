@@ -1,6 +1,6 @@
 If you are looking for an alternative to Amethyst, these are some other Rust game engine projects you might be interested in:
 
-Maturity | Project Name | Author(s) | Description | Users
+Status | Project Name | Author(s) | Description | Users
 ---------|--------------|-----------|-------------|------
 Stable | [Piston](http://piston.rs/) | Sven Nilsen, et al. | Vast collection of building blocks for making engines | [Hematite](http://hematite.piston.rs/), [many others](https://github.com/PistonDevelopers/piston/wiki/Games-Made-With-Piston)
 Early Stages | [Anima](http://www.anima-engine.org/) | Dragoș Tiselice, et al. | Quirky performance oriented game engine | 
@@ -8,7 +8,7 @@ Early Stages | [Amethyst](https://github.com/amethyst/amethyst) | Eyal Kalderon,
 Early Stages | [Gunship-rs](https://github.com/excaliburHisSheath/gunship-rs) | David LeGare | An experimental game engine written in Rust | 
 Early Stages | [Turbine](https://github.com/PistonDevelopers/turbine) | Piston Developers | Part of the Piston project | 
 Abandoned | [Claymore](https://github.com/kvark/claymore) | Dzmitry Malyshau | 3D engine based on high-level GFX libraries | Claymore (game)
-Abandoned? | [Kiss3D](http://kiss3d.org/) | Sébastien Crozet | Simple to use extensible game engine with integrated physics and OpenGL rendering | [Grow](https://github.com/jaredly/grow), [ParView](https://github.com/wackywendell/parview), [Space colonization](https://github.com/mneumann/space-colonization-rs)
+Maintained | [Kiss3D](http://kiss3d.org/) | Sébastien Crozet | Simple to use extensible game engine with integrated physics and OpenGL rendering | [Grow](https://github.com/jaredly/grow), [ParView](https://github.com/wackywendell/parview), [Space colonization](https://github.com/mneumann/space-colonization-rs)
 Abandoned | [Snowmew](https://github.com/csherratt/snowmew) | Colin Sherratt | Beautiful 3D engine with GFX rendering | [Petri](https://github.com/csherratt/petri)
 Abandoned | [Whiske-rs](https://github.com/whiske-rs/whiske) | Colin Sherratt | Engine with parallel ECS, rendered with GFX | 
 Not Public | [Thungsten](https://gist.github.com/LaylConway/2ac52d2f96ff0acd27f0) | Layl Conway | Engine built around game-specific models, supports Glium rendering | 
