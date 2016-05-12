@@ -4,7 +4,7 @@ Status | Project Name | Author(s) | Description | Users
 ---------|--------------|-----------|-------------|------
 Stable | [Piston](http://piston.rs/) | Sven Nilsen, et al. | Vast collection of building blocks for making engines | [Hematite](http://hematite.piston.rs/), [many others](https://github.com/PistonDevelopers/piston/wiki/Games-Made-With-Piston)
 Early Stages | [Anima](http://www.anima-engine.org/) | Dragoș Tiselice, et al. | Quirky performance oriented game engine | 
-Early Stages | [Amethyst](https://github.com/amethyst/amethyst) | Eyal Kalderon, et al. | Data-oriented game engine | 
+Early Stages | [Amethyst](https://github.com/amethyst/amethyst) | Eyal Kalderon, et al. | Data-oriented game engine with GFX renderer and [specs](https://github.com/slide-rs/specs) ECS | 
 Early Stages | [Gunship-rs](https://github.com/excaliburHisSheath/gunship-rs) | David LeGare | An experimental game engine written in Rust | 
 Early Stages | [Turbine](https://github.com/PistonDevelopers/turbine) | Piston Developers | Part of the Piston project | 
 Abandoned | [Claymore](https://github.com/kvark/claymore) | Dzmitry Malyshau | 3D engine based on high-level GFX libraries | Claymore (game)
