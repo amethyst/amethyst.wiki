@@ -6,7 +6,7 @@
 
 [ho]: https://github.com/amethyst/amethyst/wiki
 [ab]: https://www.amethyst.rs/book/
-[ad]: https://www.amethyst.rs/doc/amethyst/index.html
+[ad]: https://www.amethyst.rs/doc/develop/amethyst/
 
 **Package List**
 
