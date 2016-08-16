@@ -55,5 +55,4 @@ When publishing a finished game, the file structure must look like this:
 * **your_published_game**
   * **save** (Game save files)
   * resources.zip (Compressed version of your resources hierarchy)
-  * libamethyst_* (Dynamically-linked Amethyst systems, as *.dll/.so/.dylib)
   * your_finished_game (Application executable, as *.exe/.bin)
