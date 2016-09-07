@@ -44,6 +44,14 @@ impl State for Intro {
 struct Game;
 
 impl State for Game {
+    fn handle_events(&mut self, events: &[Event], _delta: Duration) -> Trans {
+        if user_pressed_esc {
+            Trans::Push(Box::new(Paused))
+        } else {
+            Trans::None
+        }
+    }
+
     fn on_leave(&mut self) {
         // Dim the screen
     }
@@ -53,9 +61,6 @@ impl State for Game {
     }
 
     fn update(&mut self, _delta: Duration) -> Trans {
-        if should_pause {
-            Trans::Push(Box::new(Paused))
-        }
         // Gameplay...
         Trans::None
     }
@@ -64,10 +69,15 @@ impl State for Game {
 struct Paused;
 
 impl State for Paused {
-    fn update(&mut self, _delta: Duration) -> Trans {
+    fn handle_events(&mut self, events: &[Event], _delta: Duration) -> Trans {
         if user_clicked_resume {
             Trans::Pop
+        } else {
+            Trans::None
         }
+    }
+
+    fn update(&mut self, _delta: Duration) -> Trans {
         // Render pause screen...
         Trans::None
     }
