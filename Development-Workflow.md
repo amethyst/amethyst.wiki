@@ -19,12 +19,10 @@
    1. If the pull request was against **develop**:
       1. Create a new **release-X.Y** branch.
       2. Update the respective `CHANGELOG.md` and version numbers of the crates.
-      3. Update the Crates.io shield in the `README.md` to the newest version number.
    2. If the pull request was against a **release-X.Y** branch:
       1. Switch to the appropriate branch.
       2. Update the respective `CHANGELOG.md` and version numbers of the crates.
-      3. Update the Crates.io shield in the `README.md` to the newest version number.
-      4. Merge the bugfix(es) back into **develop**.
+      3. Merge the bugfix(es) back into **develop**.
 4. Merge the branch into **master**.
 5. Tag the new release.
    1. Go to `https://github.com/amethyst/${REPO}/releases` and click "Draft a new release".
