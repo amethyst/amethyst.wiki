@@ -15,7 +15,7 @@ The current release series is 0.X.Y "Explosive Cleric".
 ### Package List
 
 * [amethyst][am] - The game engine itself
-  * [amethyst_ecs][ae] - Parallel entity-component-system (ECS) framework powered by [specs][sp]
+  * [amethyst_ecs][ae] - Parallel entity-component-system (ECS) framework based on [specs][sp]
   * [amethyst_renderer][ar] - Parallel renderer powered by [GFX][gf]
 * [amethyst_tools][at] - Command-line tools to help manage game projects
 
