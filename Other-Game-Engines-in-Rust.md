@@ -12,3 +12,4 @@ Early Stages | [Turbine](https://github.com/PistonDevelopers/turbine) | Piston D
 Abandoned | [Claymore](https://github.com/kvark/claymore) | Dzmitry Malyshau | 3D engine based on high-level GFX libraries | Claymore (game)
 Abandoned | [Snowmew](https://github.com/csherratt/snowmew) | Colin Sherratt | Beautiful 3D engine with GFX rendering | [Petri](https://github.com/csherratt/petri)
 Abandoned | [Whiske-rs](https://github.com/whiske-rs/whiske) | Colin Sherratt | Engine with parallel ECS, rendered with GFX | 
+Abandoned | [GGEZ](https://github.com/ggez/ggez) | Rafael Epplée | Make good games easily: draw some text, play sounds, get a window up and display graphics. |
