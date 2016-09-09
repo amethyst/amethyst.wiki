@@ -2,7 +2,7 @@
 
 Feature                                       | Issue(s)     | Status
 ----------------------------------------------|--------------|-----------
-Split engine into multiple crates             |              | :heavy_check_mark: 
+Split engine into multiple crates             | [#13]        | :heavy_check_mark: 
 Engine in one repository, tools in another    |              | :heavy_check_mark: 
 Stabilize state management                    |              | :heavy_minus_sign: 
 Game state snapshot/restore                   |              |
@@ -23,6 +23,7 @@ Write "Pong clone" tutorial, add example code |              |
 Demo recording and playback                   |              |
 
 [#10]: https://github.com/amethyst/amethyst/issues/10
+[#13]: https://github.com/amethyst/amethyst/issues/13
 [#29]: https://github.com/amethyst/amethyst/issues/29
 [#34]: https://github.com/amethyst/amethyst/issues/34
 [#46]: https://github.com/amethyst/amethyst/issues/46
