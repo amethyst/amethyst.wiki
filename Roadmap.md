@@ -13,6 +13,7 @@ Event handling                                | [#46]        | :heavy_minus_sign
 Keyboard input handling                       |              | :heavy_check_mark: 
 Mouse input handling                          |              |
 Touch input handling                          |              |
+Audio support                                 |              |
 Core asset management                         | [#52]        | :heavy_minus_sign: 
 Reading assets from either disk or .zip files |              |
 Streaming large assets                        |              |
