@@ -1,75 +1,35 @@
 ### Version 0.X.Y "Explosive Cleric"
 
-* [x] Repository Changes
-  * [x] Separation of engine into separate crates and sub-crates
-  * [x] Consolidation of engine crates into one Git repository, tools into another
-* [x] Core Functionality
-  * [x] Stabilize state management
-    * [ ] State snapshot/restore/playback
-  * [ ] Implement thread-safe ECS framework
-    * [x] Entity management
-    * [x] Component management
-    * [ ] World
-      * [ ] Encapsulation of entities and components
-      * [ ] Snapshot/restore
-    * [ ] Systems (aka Processors)
-      * [ ] API stabilization
-      * [ ] Parallel reading of World
-      * [ ] Priority designation
-      * [ ] Deferred submission of World updates
-* [x] Renderer clean-up
-  * [x] Clean up old code
-  * [x] Pull in [GFX][gr] dependency
+Feature                                       | Issue(s)     | Status
+----------------------------------------------|--------------|-----------
+Split engine into multiple crates             |              | :heavy_check_mark: 
+Engine in one repository, tools in another    |              | :heavy_check_mark: 
+Stabilize state management                    |              | :heavy_minus_sign: 
+Game state snapshot/restore                   |              |
+Implement parallel ECS framework              | [#10]        | :heavy_check_mark: 
+Implement basic renderer                      | [#19], [#57] | :heavy_minus_sign: 
+Encapsulate renderer inside of ECS processor  |              |
+Event handling                                | [#46]        | :heavy_minus_sign: 
+Core asset management                         |              | :heavy_minus_sign: 
+Reading assets from either disk or .zip files |              |
+Streaming large assets                        |              |
+Core engine configuration                     | [#29]        | :heavy_minus_sign: 
+"Shards" extension system                     | [#34]        | :heavy_minus_sign: 
+Demo recording and playback                   |              |
 
-[gr]: https://github.com/gfx-rs/gfx
+[#10]: https://github.com/amethyst/amethyst/issues/10
+[#29]: https://github.com/amethyst/amethyst/issues/29
+[#34]: https://github.com/amethyst/amethyst/issues/34
+[#46]: https://github.com/amethyst/amethyst/issues/46
+[#57]: https://github.com/amethyst/amethyst/issues/57
 
 ### Version 0.1.0 "Uncanny Snow"
 
-* [x] Engine Barebones
-  * [x] Basic state management
-    * [x] State trait
-    * [x] StateMachine skeleton
-  * [x] Initial state
-  * [x] Create game loop
-    * [x] Stopwatch
-    * [x] Working update() and fixed_update()
-* [x] Renderer Barebones
-  * [x] Frontend skeleton
-    * [x] Base submission format
-  * [x] Intermediate Representation
-    * [x] Command/CommandBuffer
-    * [x] CommandEncoder
-      * [x] CommandBuffer building
-    * [x] CommandQueue
-      * [x] Sorting of queued CommandBuffers
-  * [x] Backend API
-    * [x] Traits
-    * [x] GPU types (enums, handles, etc.)
-    * [x] GPU state modeling
+Feature                               | Issue(s) | Status
+--------------------------------------|----------|-------------------
+Game state machine                    |          | :heavy_check_mark:
+Stopwatch for measuring delta time    |          | :heavy_check_mark: 
+Fixed-step game loop                  |          | :heavy_check_mark: 
+Renderer skeleton                     | [#19]    | :heavy_minus_sign: 
 
----
-
-### Future
-
-* [ ] Core Functionality
-  * [ ] Resource loading and streaming
-  * [ ] Configuration file parsing
-* [ ] Modules
-  * [ ] Basic module API
-  * [ ] Create Rendering module
-* [ ] Renderer
-  * [ ] Separate as independent package
-  * [ ] Frontend
-    * [ ] RenderPipeline structure
-    * [ ] RenderPipeline parsing
-      * [ ] GPU resource initialization
-      * [ ] Uniform support
-    * [ ] Submission format
-      * [ ] Lights
-      * [ ] Objects
-    * [ ] Integrate multithreading
-  * [ ] Intermediate Representation
-    * [ ] CommandEncoder
-      * [ ] Sort key generation
-    * [ ] CommandQueue
-      * [ ] Integrate multithreading
+[#19]: https://github.com/amethyst/amethyst/issues/19
