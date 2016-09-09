@@ -10,17 +10,23 @@ Implement parallel ECS framework              | [#10]        | :heavy_check_mark
 Implement basic renderer                      | [#19], [#57] | :heavy_minus_sign: 
 Encapsulate renderer inside of ECS processor  |              |
 Event handling                                | [#46]        | :heavy_minus_sign: 
-Core asset management                         |              | :heavy_minus_sign: 
+Keyboard input handling                       |              | :heavy_check_mark: 
+Mouse input handling                          |              |
+Touch input handling                          |              |
+Core asset management                         | [#52]        | :heavy_minus_sign: 
 Reading assets from either disk or .zip files |              |
 Streaming large assets                        |              |
 Core engine configuration                     | [#29]        | :heavy_minus_sign: 
 "Shards" extension system                     | [#34]        | :heavy_minus_sign: 
+Complete command-line build tool              |              |
+Write "Pong clone" tutorial, add example code |              |
 Demo recording and playback                   |              |
 
 [#10]: https://github.com/amethyst/amethyst/issues/10
 [#29]: https://github.com/amethyst/amethyst/issues/29
 [#34]: https://github.com/amethyst/amethyst/issues/34
 [#46]: https://github.com/amethyst/amethyst/issues/46
+[#52]: https://github.com/amethyst/amethyst/issues/52
 [#57]: https://github.com/amethyst/amethyst/issues/57
 
 ### Version 0.1.0 "Uncanny Snow"
