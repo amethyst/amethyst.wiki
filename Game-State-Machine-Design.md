@@ -4,7 +4,7 @@ In section 1.2.1 of his seminal textbook, [*Game Engine Architecture*][ga], Jaso
 
 The above requirements call for game state management to be built into the engine itself. Some available engines don't expose a game state machine directly to their users for various reasons. This is fine for simple games, yet a cursory Google search shows that users who want to make more complex games usually end up [writing their own game state managers][gs] anyway.
 
-[gs]: http://rusticode.com/2013/12/11/creating-game-manager-using-state-machine-and-singleton-pattern-in-unity3d/
+[gs]: https://www.packtpub.com/books/content/creating-simple-gamemanager-using-unity3d
 
 As such, the best course of action is to create a usable and maintainable game state machine and have client applications define their own states and transitions as they like.
 
