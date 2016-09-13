@@ -28,9 +28,9 @@
     * [Design Crossroads][ed2]
     * [Entities and Components][ec]
     * [Processors][pr]
+  * [Event Handling][eh]
   * [Project Structure][ps]
     * [Configuration][cf]
-* [Event Handling][eh]
 * [Renderer][rd]
 * Tooling
   * [CLI][ct]
@@ -40,8 +40,8 @@
 [ed2]: https://github.com/amethyst/amethyst/wiki/ECS-Design-Crossroads
 [ec]: https://github.com/amethyst/amethyst/wiki/Entity-and-Component-Design
 [pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
-[ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [eh]: https://github.com/amethyst/amethyst/wiki/Event-Handling-Design
+[ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/amethyst/amethyst/wiki/Configuration-Design
 [rd]: https://github.com/amethyst/amethyst/wiki/Renderer-Design
 [ct]: https://github.com/amethyst/amethyst/wiki/CLI-Tool-Design
