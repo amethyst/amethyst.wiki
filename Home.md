@@ -42,6 +42,7 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
     * [Processors][pr]
   * [Project Structure][ps]
     * [Configuration][cf]
+* [Event Handling][eh]
 * [Renderer][rd]
 * Tooling
   * [CLI][ct]
@@ -53,6 +54,7 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 [pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
 [ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/amethyst/amethyst/wiki/Configuration-Design
+[eh]: https://github.com/amethyst/amethyst/wiki/Event-Handling-Design
 [rd]: https://github.com/amethyst/amethyst/wiki/Renderer-Design
 [ct]: https://github.com/amethyst/amethyst/wiki/CLI-Tool-Design
 
