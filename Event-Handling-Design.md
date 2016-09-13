@@ -13,4 +13,9 @@ TODO
 
 ## Tentative Design
 
-TODO
+```rust
+pub enum Event<T> {
+     Window(winit::Event),
+     User(T),
+}
+```
