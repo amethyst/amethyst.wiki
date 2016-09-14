@@ -38,7 +38,7 @@ struct Game;
 impl State for Game {
     fn update(&mut self, ctx: &mut Context, _: &mut World) -> Trans {
         // Example usage of event polling.
-        if let Some(e) = ctx.events.recv::<CollisionEvent>() {
+        while let Some(e) = ctx.events.recv::<CollisionEvent>() {
             // ...
         }
     }
