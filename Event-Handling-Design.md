@@ -11,7 +11,13 @@
 
 * Create a new event-driven windowing or input system.
 
-## Possible Design 1
+## Ergonomics
+
+* Traditional polling of events
+* Handlers that fire when events are triggered (closures, external callbacks, or both?)
+* Both of these?
+
+## Tentative Design
 
 ```rust
 struct CollisionEvent {
@@ -20,6 +26,7 @@ struct CollisionEvent {
     pub obj_b: Entity,
 }
 
+struct Physics;
 impl Processor<Arc<Mutex<Context>>> for Physics {
      fn run(&mut self, arg: RunArg, ctx: Arc<Mutex<Context>>) {
          let mut context = ctx.lock().unwrap();
@@ -34,7 +41,6 @@ impl Processor<Arc<Mutex<Context>>> for Physics {
 }
 
 struct Game;
-
 impl State for Game {
     fn update(&mut self, ctx: &mut Context, _: &mut World) -> Trans {
         // Example usage of event polling.
