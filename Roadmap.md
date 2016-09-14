@@ -8,7 +8,7 @@ Stabilize state management                    |              | :heavy_minus_sign
 Game state snapshot/restore                   |              |
 Implement parallel ECS framework              | [#10]        | :heavy_check_mark: 
 Implement basic renderer                      | [#19], [#57] | :heavy_minus_sign: 
-Encapsulate renderer inside of ECS processor  |              |
+Encapsulate renderer inside of ECS processor  |              | :heavy_minus_sign: 
 Event handling                                | [#46]        | :heavy_minus_sign: 
 Keyboard input handling                       |              | :heavy_check_mark: 
 Mouse input handling                          |              |
@@ -20,7 +20,7 @@ Streaming large assets                        |              |
 Core engine configuration                     | [#29]        | :heavy_minus_sign: 
 "Shards" extension system                     | [#34]        | :heavy_minus_sign: 
 Complete command-line build tool              |              |
-Write "Pong clone" tutorial, add example code |              |
+Write "Pong clone" tutorial, add example code |              | :heavy_minus_sign: 
 Demo recording and playback                   |              |
 
 [#10]: https://github.com/amethyst/amethyst/issues/10
