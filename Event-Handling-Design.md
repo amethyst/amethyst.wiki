@@ -51,11 +51,11 @@ impl Processor<Arc<Mutex<Context>>> for Physics {
 struct Game;
 impl State for Game {
     fn update(&mut self, ctx: &mut Context, _: &mut World) -> Trans {
-        while let Some(e) = ctx.events.poll::<WindowEvent>() {
+        for e in ctx.events.poll::<WindowEvent>() {
             // React to input here
         }
         
-        while let Some(e) = ctx.events.poll::<CollisionEvent>() {
+        for e in ctx.events.poll::<CollisionEvent>() {
             // React to collision here
         }
 
