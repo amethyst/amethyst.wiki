@@ -26,6 +26,14 @@ struct CollisionEvent {
     pub obj_b: Entity,
 }
 
+enum WindowEvent {
+    Closed,
+    Resized(u32, u32),
+    KeyPressed(VirtualKeyCode),
+    KeyReleased(VirtualKeyCode),
+    // ...
+}
+
 struct Physics;
 impl Processor<Arc<Mutex<Context>>> for Physics {
      fn run(&mut self, arg: RunArg, ctx: Arc<Mutex<Context>>) {
@@ -43,10 +51,15 @@ impl Processor<Arc<Mutex<Context>>> for Physics {
 struct Game;
 impl State for Game {
     fn update(&mut self, ctx: &mut Context, _: &mut World) -> Trans {
-        // Example usage of event polling.
-        while let Some(e) = ctx.events.recv::<CollisionEvent>() {
-            // ...
+        while let Some(e) = ctx.events.poll::<WindowEvent>() {
+            // React to input here
         }
+        
+        while let Some(e) = ctx.events.poll::<CollisionEvent>() {
+            // React to collision here
+        }
+
+        Trans::None
     }
 }
 
