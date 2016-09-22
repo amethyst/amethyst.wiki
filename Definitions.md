@@ -1,3 +1,5 @@
+> This page should eventually be moved into the [Amethyst Book][bk], whether verbatim or otherwise, and ultimately removed from the wiki.
+
 ### State
 
 This indicates what mode of gameplay we are in. Each state is given an empty world the user can populate. Examples of states might include `Intro`, `MainMenu`, `InGame`, `Paused`, `Credits`, `GameOver`, etc.
