@@ -15,11 +15,13 @@ The current release series is 0.X.Y "Explosive Cleric".
 ### Package List
 
 * [amethyst][am] - The game engine itself
+  * [amethyst_config][ac] - Macros for easily initializing structs from YAML files
   * [amethyst_ecs][ae] - Parallel entity-component-system (ECS) framework based on [specs][sp]
   * [amethyst_renderer][ar] - Parallel renderer powered by [GFX][gf]
 * [amethyst_tools][at] - Command-line tools to help manage game projects
 
 [am]: https://crates.io/crates/amethyst/
+[ac]: https://crates.io/crates/amethyst_config/
 [ae]: https://crates.io/crates/amethyst_ecs/
 [ar]: https://crates.io/crates/amethyst_renderer/
 [at]: https://crates.io/crates/amethyst_tools/
