@@ -4,7 +4,7 @@ Many, if not most, graphical applications today operate on some sort of *event-d
 
 This doesn't mean that events have no place in game development. On the contrary, they are a really user-friendly way for game logic to react to in-game occurrences. Engines like Unreal and Unity make heavy use of events for notifying relevant code when something notable has occurred in the game world. Demo recording and playback is especially easy if all relevant events are captured with their relevant timestamps and then replayed accurately at a later date.
 
-# Goals
+## Goals
 
 * Develop a flexible event system well-suited for making games.
   * Avoid API boilerplate where possible.
