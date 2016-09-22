@@ -95,7 +95,7 @@ fn main() {
   * Engine events use a fixed enum type, meaning they are very simple and easy to poll.
   * Gameplay events use signals/slots, which are easy to use from scripts and eliminate any need for filtering.
 * Cons
-  * More difficult to snapshot the state of the entire engine (is this needed?)
+  * More difficult to snapshot the state of the entire engine, though it's debateable if this is really needed.
 
 ```rust
 struct Physics {
