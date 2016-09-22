@@ -1,12 +1,14 @@
 **Basics**
 
 * [Home][ho]
-* [Amethyst Book][ab]
-* [API Reference][ad]
+* [Amethyst Book][bk]
+* [API Reference][ap]
+* [Definitions][de]
 
 [ho]: https://github.com/amethyst/amethyst/wiki
-[ab]: https://www.amethyst.rs/book/
-[ad]: https://www.amethyst.rs/doc/develop/amethyst/
+[bk]: https://www.amethyst.rs/book/
+[ap]: https://www.amethyst.rs/doc/develop/amethyst/
+[de]: https://github.com/amethyst/amethyst/wiki/Definitions
 
 **Package List**
 
