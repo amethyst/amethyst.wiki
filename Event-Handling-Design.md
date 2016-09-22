@@ -1,9 +1,16 @@
-## Goals
+Many, if not most, graphical applications today operate on some sort of *event-driven* framework. In a basic event-driven program, an application waits indefinitely until the user provides some kind of input such as a keypress or mouse click (this is called an "event") at which point the program reacts to the input and then waits indefinitely for the next input. Video games, however, operate very differently! They don't sit idle and wait when no input is being given. As such, games instead usually contain some kind of main loop which is constantly spinning, performing useful work with or without user input (see [this article on *Game Programming Patterns*][gp]).
 
-* Develop a flexible event queue well-suited for making games.
+[gp]: http://gameprogrammingpatterns.com/game-loop.html
+
+This doesn't mean that events have no place in game development. On the contrary, they are a really user-friendly way for game logic to react to in-game occurrences. Engines like Unreal and Unity make heavy use of events for notifying relevant code when something notable has occurred in the game world. Demo recording and playback is especially easy if all relevant events are captured with their relevant timestamps and then replayed accurately at a later date.
+
+# Goals
+
+* Develop a flexible event system well-suited for making games.
   * Avoid API boilerplate where possible.
   * Easily accessible from the game state machine and from systems (aka "processors").
 * Should support both [`winit`][wi] events as well as user-provided event types.
+* Can be easily snapshotted and played back with accurate timings.
 
 [wi]: https://github.com/tomaka/winit
 
