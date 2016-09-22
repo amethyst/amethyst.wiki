@@ -118,7 +118,7 @@ impl Processor<Arc<Mutex<Context>>> for Physics {
 struct Game;
 impl State for Game {
     fn on_start(&mut self, procs: &mut Processors, _: &mut World) {
-        procs.on_collide.connect(| obj1, obj2, point | {
+        procs.physics.on_collide.connect(| obj1, obj2, point | {
             // React to collision here
         });
     }
