@@ -89,7 +89,7 @@ fn main() {
     * Engine events, e.g. window resized or keypresses, are polled from a global queue.
     * Gameplay events, e.g. two objects collided, use Qt-style signal/slot callbacks.
   * Pros
-    * Engine events use a fixed enum type (maybe just re-export `winit::Event`, meaning they are very simple and easy to poll.
+    * Engine events use a fixed enum type, meaning they are very simple and easy to poll.
     * Gameplay events use signals/slots, which are easy to use from scripts and eliminate any need for filtering.
   * Cons
     * More difficult to snapshot the state of the entire engine (is this needed?)
