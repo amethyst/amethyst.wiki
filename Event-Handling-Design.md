@@ -2,7 +2,9 @@ Many, if not most, graphical applications today operate on some sort of *event-d
 
 [gp]: http://gameprogrammingpatterns.com/game-loop.html
 
-This doesn't mean that events have no place in game development. On the contrary, they are a really user-friendly way for game logic to react to in-game occurrences. Engines like Unreal and Unity make heavy use of events for notifying relevant code when something notable has occurred in the game world. Demo recording and playback is especially easy if all relevant events are captured with their relevant timestamps and then replayed accurately at a later date.
+This doesn't mean that events have no place in game development. On the contrary, they are a really user-friendly way for game logic to react to in-game occurrences. Engines like Unreal and Unity make heavy use of events for notifying relevant code when something notable has occurred in the game world.
+
+An extra perk of having an in-game event system is demo recording and playback. This is made especially convenient: if all relevant events are captured with their relevant timestamps in-game, they can then be replayed at a later date to accurately replicate a past game session.
 
 ## Goals
 
