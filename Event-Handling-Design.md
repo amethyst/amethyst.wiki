@@ -11,27 +11,21 @@
 
 * Create a new event-driven windowing or input system.
 
-## Ergonomics
-
-* Traditional polling of events
-* Handlers that fire when events are triggered (closures, external callbacks, or both?)
-* Both of these?
-
 ## Design 1
 
-* Events can be submitted to or polled from a global queue.
-  * Details
+* Summary
+    * Events can be submitted to or polled from a global queue.
     * Events are structs of arbitrary size and type.
     * Global queue is a broadcast medium, queue users can filter the queue for relevant messages.
-  * Pros
-    * Simpler in terms of overall design.
-    * No hard-coded event type means high extensibility.
-  * Cons
-    * Must be completely generic and hold arbitrarily sized types.
-    * Everything needs mutable access to queue, therefore locking is needed, possible bottleneck.
-    * May be difficult to define new event types at runtime via scripts.
-    * Who is allowed to purge the queue and when?
-    * Can we or should we indicate priority?
+* Pros
+  * Simpler in terms of overall design.
+  * No hard-coded event type means high extensibility.
+* Cons
+  * Must be completely generic and hold arbitrarily sized types.
+  * Everything needs mutable access to queue, therefore locking is needed, possible bottleneck.
+  * May be difficult to define new event types at runtime via scripts.
+  * Who is allowed to purge the queue and when?
+  * Can we or should we indicate priority?
 
 ```rust
 struct CollisionEvent {
@@ -84,15 +78,15 @@ fn main() {
 
 ## Design 2
 
-* Treat gameplay and engine-level events differently.
-  * Details
-    * Engine events, e.g. window resized or keypresses, are polled from a global queue.
-    * Gameplay events, e.g. two objects collided, use Qt-style signal/slot callbacks.
-  * Pros
-    * Engine events use a fixed enum type, meaning they are very simple and easy to poll.
-    * Gameplay events use signals/slots, which are easy to use from scripts and eliminate any need for filtering.
-  * Cons
-    * More difficult to snapshot the state of the entire engine (is this needed?)
+* Summary
+  * Treat gameplay and engine-level events differently.
+  * Engine events, e.g. window resized or keypresses, are polled from a global queue.
+  * Gameplay events, e.g. two objects collided, use Qt-style signal/slot callbacks.
+* Pros
+  * Engine events use a fixed enum type, meaning they are very simple and easy to poll.
+  * Gameplay events use signals/slots, which are easy to use from scripts and eliminate any need for filtering.
+* Cons
+  * More difficult to snapshot the state of the entire engine (is this needed?)
 
 ```rust
 struct Physics {
