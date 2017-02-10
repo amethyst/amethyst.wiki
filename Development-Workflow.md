@@ -17,8 +17,8 @@
 2. Upon accepting the pull request, decide [whether it warrants a new release][re].
 3. If it does, prepare for a new release.
    1. If the pull request was against **develop**:
-      1. Create a new **release-X.Y** branch.
-      2. Update the respective `CHANGELOG.md` and version numbers of the crates.
+      1. Update the respective `CHANGELOG.md` and version numbers of the crates.
+      2. Create a new **release-X.Y** branch and switch to it.
    2. If the pull request was against a **release-X.Y** branch:
       1. Switch to the appropriate branch.
       2. Update the respective `CHANGELOG.md` and version numbers of the crates.
@@ -31,9 +31,9 @@
    4. For the release title, enter `Release X.Y.Z` (e.g. `Release 0.1` or `Release 1.2`).
    5. Paste into the description the Markdown you added to the `CHANGELOG.md`.
    6. Submit.
-6. Switch to the **master** branch and publish the changed crates to Crates.io. Priority, from first to last:
+6. Publish the changed crates to Crates.io. Priority, from first to last:
    1. `amethyst_tools`
-   2. `amethyst_ecs`, `amethyst_renderer`
+   2. `amethyst_config`, `amethyst_renderer`
    3. `amethyst`
 
 [re]: https://github.com/amethyst/amethyst/wiki/Releases
