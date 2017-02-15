@@ -38,9 +38,34 @@ Such flexibility is definitely desirable in a game engine, but being *too* flexi
 
 ## Tentative Design
 
-### Modular Crates
+There should be two forms of modularity available to users in Amethyst:
 
-When designing modular software, one should keep in mind these two rules of thumb in order to avoid cyclical dependencies:
+1. Customizing the `amethyst` crate to a limited extent by turning features off or on ("shards").
+2. Ignoring the `amethyst` crate entirely and rolling your own engine, mixing and matching whatever sub-crates the user wants.
+
+### 1. Modularity through shards
+
+Implemented? | Shard name         | Depends on | First party crates needed                               | Required? | Enabled by default?
+-------------|--------------------|------------|---------------------------------------------------------|-----------|--------------------
+:x:          | `assets`           |            | `amethyst`                                              | No        | Yes
+:x:          | `audio`            |            | `amethyst`                                              | No        | Yes
+:x:          | `physics`          |            | `amethyst`                                              | No        | Yes
+:x:          | `project` ([#152]) | `assets`   | `amethyst`, `amethyst_project` (?)                      | No        | Yes
+:x:          | `rendering`        | `project`  | `amethyst`, `amethyst_project` (?), `amethyst_renderer` | No (?)    | Yes
+
+[#152]: https://github.com/amethyst/amethyst/pull/152
+
+Please note that shard dependencies are *not* equivalent to crate dependencies! Please do not get them confused. Below is an incomplete crate dependency graph in table form for comparison:
+
+Crate name          | Required dependencies | Optional dependencies
+--------------------|-----------------------|--------------------------------------------
+`amethyst`          | `specs`               | `amethyst_project` (?), `amethyst_renderer`
+`amethyst_project`  | `yaml_rust`           |
+`amethyst_renderer` | `gfx`                 | `gfx_device_dx11`, `gfx_device_gl`, etc.
+
+### 2. Modularity through using separate crates
+
+When designing modular software, one should keep these two rules of thumb in mind to avoid cyclical dependencies:
 
 1. Crates on the top should always depend on the crates on the bottom, never the reverse. *No exceptions!*
 2. If a cyclical dependency does appear, either merge the two modules into one or modify them both so the cycle is broken.
@@ -76,23 +101,3 @@ When designing modular software, one should keep in mind these two rules of thum
  | amethyst_project |  | amethyst_renderer |
  +------------------+  +-------------------+
 ```
-
-### Modular engine features
-
-Implemented? | Shard name         | Depends on | First party crates needed                         | Required? | Enabled by default?
--------------|--------------------|------------|---------------------------------------------------|-----------|--------------------
-:x:          | `assets`           |            | amethyst                                          | No        | Yes
-:x:          | `audio`            |            | amethyst                                          | No        | Yes
-:x:          | `physics`          |            | amethyst                                          | No        | Yes
-:x:          | `project` ([#152]) | `assets`   | amethyst, amethyst_project (?)                    | No        | Yes
-:x:          | `rendering`        | `project`  | amethyst, amethyst_project (?), amethyst_renderer | No (?)    | Yes
-
-[#152]: https://github.com/amethyst/amethyst/pull/152
-
-Please note that shard dependencies are *not* equivalent to crate dependencies! Please do not get them confused. Below is an incomplete crate dependency graph in table form for comparison:
-
-Crate name          | Required dependencies | Optional dependencies
---------------------|-----------------------|--------------------------------------------
-`amethyst`          | `specs`               | `amethyst_project` (?), `amethyst_renderer`
-`amethyst_project`  | `yaml_rust`           |
-`amethyst_renderer` | `gfx`                 | `gfx_device_dx11`, `gfx_device_gl`, etc.
