@@ -1,3 +1,5 @@
+We definitely want to avoid the fragmentation endemic to Piston where the user has to assemble a bunch of disparate pieces together to make a game. We approach modularity from a different angle: Amethyst is presented to the user as a cohesive whole, but its parts can be used independently of the top-level amethyst crate if users desire more flexibility and prefer instead to "roll their own."
+
 ## Goals
 
 * TODO
