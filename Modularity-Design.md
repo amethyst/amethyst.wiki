@@ -38,14 +38,15 @@ Such flexibility is definitely desirable in a game engine, but being *too* flexi
 
 ## Tentative Design
 
-Shard Name     | Depends on      | Crates needed                                     | Required? | Enabled by default?
----------------|-----------------|---------------------------------------------------|-----------|--------------------
-engine         |                 | amethyst                                          | Yes       | Yes
-assets         | engine          | amethyst                                          | No        | Yes
-audio          | engine          | amethyst                                          | No        | Yes
-physics        | engine          | amethyst                                          | No        | Yes
-project (#152) | engine, assets  | amethyst, amethyst_project (?)                    | No        | Yes
-rendering      | engine, project | amethyst, amethyst_project (?), amethyst_renderer | No        | Yes
+Implemented? | Shard name         | Depends on | First party crates needed                         | Required? | Enabled by default?
+-------------|--------------------|------------|---------------------------------------------------|-----------|--------------------
+:x:          | `assets`           |            | amethyst                                          | No        | Yes
+:x:          | `audio`            |            | amethyst                                          | No        | Yes
+:x:          | `physics`          |            | amethyst                                          | No        | Yes
+:x:          | `project` ([#152]) | `assets`   | amethyst, amethyst_project (?)                    | No        | Yes
+:x:          | `rendering`        | `project`  | amethyst, amethyst_project (?), amethyst_renderer | No (?)    | Yes
+
+[#152]: https://github.com/amethyst/amethyst/pull/152
 
 Please note that shards are *not* equivalent to the engine's crate dependency graph! Please do not get them confused. Below is an incomplete crate dependency graph in table form for comparison:
 
