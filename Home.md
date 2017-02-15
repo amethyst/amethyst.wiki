@@ -43,9 +43,9 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
     * [Entities and Components][ec]
     * [Processors][pr]
   * [Event Handling][eh]
+  * [Modularity][md]
   * [Project Structure][ps]
     * [Configuration][cf]
-    * [Extensions ("shards")][sh]
 * [Renderer][rd]
 * Tooling
   * [CLI][ct]
@@ -55,10 +55,10 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 [ed2]: https://github.com/amethyst/amethyst/wiki/ECS-Design-Crossroads
 [ec]: https://github.com/amethyst/amethyst/wiki/Entity-and-Component-Design
 [pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
-[ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [eh]: https://github.com/amethyst/amethyst/wiki/Event-Handling-Design
+[sh]: https://github.com/amethyst/amethyst/wiki/Modularity-Design
+[ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/amethyst/amethyst/wiki/Configuration-Design
-[sh]: https://github.com/amethyst/amethyst/wiki/Extensions-Design
 [rd]: https://github.com/amethyst/amethyst/wiki/Renderer-Design
 [ct]: https://github.com/amethyst/amethyst/wiki/CLI-Tool-Design
 
