@@ -38,6 +38,47 @@ Such flexibility is definitely desirable in a game engine, but being *too* flexi
 
 ## Tentative Design
 
+### Modular Crates
+
+When designing modular software, one should keep in mind these two rules of thumb in order to avoid cyclical dependencies:
+
+1. Crates on the top should always depend on the crates on the bottom, never the reverse. *No exceptions!*
+2. If a cyclical dependency does appear, either merge the two modules into one or modify them both so the cycle is broken.
+
+#### Cargo workspace
+
+* **amethyst**
+  * **amethyst_project**
+    * **examples**
+    * **src**
+    * Cargo.toml
+  * **amethyst_renderer**
+    * **examples**
+    * **src**
+    * Cargo.toml
+  * **book**
+  * **examples**
+  * **src**
+  * Cargo.toml
+  * CONTRIBUTING.md
+  * README.md
+
+#### Visual representation
+```
+                 +----------+
+                 | amethyst |
+                 +----+-----+
+                      |
+           +----------+----------+
+           |                     |
+           V                     V
+ +---------+--------+  +---------+---------+
+ | amethyst_project |  | amethyst_renderer |
+ +------------------+  +-------------------+
+```
+
+### Modular engine features
+
 Implemented? | Shard name         | Depends on | First party crates needed                         | Required? | Enabled by default?
 -------------|--------------------|------------|---------------------------------------------------|-----------|--------------------
 :x:          | `assets`           |            | amethyst                                          | No        | Yes
@@ -48,10 +89,10 @@ Implemented? | Shard name         | Depends on | First party crates needed      
 
 [#152]: https://github.com/amethyst/amethyst/pull/152
 
-Please note that shards are *not* equivalent to the engine's crate dependency graph! Please do not get them confused. Below is an incomplete crate dependency graph in table form for comparison:
+Please note that shard dependencies are *not* equivalent to crate dependencies! Please do not get them confused. Below is an incomplete crate dependency graph in table form for comparison:
 
-Crate name        | Required dependencies | Optional dependencies
-------------------|-----------------------|----------------------------------------
-amethyst          | specs                 | amethyst_project (?), amethyst_renderer
-amethyst_project  | yaml_rust             |
-amethyst_renderer | gfx                   | gfx_device_dx11, gfx_device_gl, etc.
+Crate name          | Required dependencies | Optional dependencies
+--------------------|-----------------------|--------------------------------------------
+`amethyst`          | `specs`               | `amethyst_project` (?), `amethyst_renderer`
+`amethyst_project`  | `yaml_rust`           |
+`amethyst_renderer` | `gfx`                 | `gfx_device_dx11`, `gfx_device_gl`, etc.
