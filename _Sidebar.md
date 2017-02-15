@@ -14,13 +14,11 @@
 
 * [amethyst][am]
   * [amethyst_config][ac]
-  * [amethyst_ecs][ae]
   * [amethyst_renderer][ar]
 * [amethyst_tools][at]
 
 [am]: https://crates.io/crates/amethyst/
 [ac]: https://crates.io/crates/amethyst_config/
-[ae]: https://crates.io/crates/amethyst_ecs/
 [ar]: https://crates.io/crates/amethyst_renderer/
 [at]: https://crates.io/crates/amethyst_tools/
 
