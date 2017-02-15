@@ -6,7 +6,7 @@ Modular programming is a software design technique that emphasizes a clear [sepa
 
 > To clarify, when we refer to modules and modularity, we aren't talking necessarily about Rust modules and crates or Amethyst-specific modules. Instead, we are discussing modules as an abstract concept or design goal that we want to fulfill.
 
-Such flexibility is definitely desirable in a game engine, but being *too* flexible can doom an engine from the very get-go. We definitely want to avoid the fragmentation endemic to [Piston][ps] where the user has to assemble a collection of disparate pieces to make a game. Modularity will be approached from a different angle: Amethyst is presented to the user as a cohesive whole, but its parts can be used independently of the top-level `amethyst` crate if users desire more flexibility and prefer instead to "roll their own" engine.
+Such flexibility is definitely desirable in a game engine, but being *too* flexible can doom an engine from the get-go. We definitely want to avoid the fragmentation endemic to [Piston][ps] where the user has to assemble a collection of disparate pieces to make a game. Modularity will be approached from a different angle: Amethyst is presented to the user as a cohesive whole, but its parts can be used independently of the top-level `amethyst` crate if users desire more flexibility and prefer instead to "roll their own" engine.
 
 [ps]: http://www.piston.rs/
 
