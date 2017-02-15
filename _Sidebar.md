@@ -33,6 +33,7 @@
     * [Entities and Components][ec]
     * [Processors][pr]
   * [Event Handling][eh]
+  * [Modularity][md]
   * [Project Structure][ps]
     * [Configuration][cf]
 * [Renderer][rd]
@@ -45,6 +46,7 @@
 [ec]: https://github.com/amethyst/amethyst/wiki/Entity-and-Component-Design
 [pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
 [eh]: https://github.com/amethyst/amethyst/wiki/Event-Handling-Design
+[md]: https://github.com/amethyst/amethyst/wiki/Modularity-Design
 [ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/amethyst/amethyst/wiki/Configuration-Design
 [rd]: https://github.com/amethyst/amethyst/wiki/Renderer-Design
