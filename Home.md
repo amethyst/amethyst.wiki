@@ -56,7 +56,7 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 [ec]: https://github.com/amethyst/amethyst/wiki/Entity-and-Component-Design
 [pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
 [eh]: https://github.com/amethyst/amethyst/wiki/Event-Handling-Design
-[sh]: https://github.com/amethyst/amethyst/wiki/Modularity-Design
+[md]: https://github.com/amethyst/amethyst/wiki/Modularity-Design
 [ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/amethyst/amethyst/wiki/Configuration-Design
 [rd]: https://github.com/amethyst/amethyst/wiki/Renderer-Design
