@@ -8,7 +8,7 @@ Active | [GGEZ](https://github.com/ggez/ggez) | Rafael Epplée | Make good games
 Early Stages | [Anima](http://www.anima-engine.org/) | Dragoș Tiselice, et al. | Quirky performance oriented game engine | 
 Early Stages | [Amethyst](https://github.com/amethyst/amethyst) | Eyal Kalderon, et al. | Data-oriented game engine with GFX renderer and [specs](https://github.com/slide-rs/specs) ECS | 
 Early Stages | [Gunship-rs](https://github.com/excaliburHisSheath/gunship-rs) | David LeGare | "The game engine for people who don't like making games" | 
-Early Stages | [Thungsten](https://github.com/carbidegames/tungsten) | Layl Conway | Engine built around game-specific models, supports Glium rendering | 
+Early Stages | [Tungsten](https://github.com/carbidegames/tungsten) | Layl Conway | Engine built around game-specific models, supports Glium rendering | 
 Early Stages | [Turbine](https://github.com/PistonDevelopers/turbine) | Piston Developers | Part of the Piston project | 
 Early Stages | [Nitro](https://github.com/Xaeroxe/nitro-game-engine) | Jacob Kiesel | Aims to be a complete game development solution |
 Abandoned | [Claymore](https://github.com/kvark/claymore) | Dzmitry Malyshau | 3D engine based on high-level GFX libraries | Claymore (game)
