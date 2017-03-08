@@ -10,6 +10,7 @@ Early Stages | [Amethyst](https://github.com/amethyst/amethyst) | Eyal Kalderon,
 Early Stages | [Gunship-rs](https://github.com/excaliburHisSheath/gunship-rs) | David LeGare | "The game engine for people who don't like making games" | 
 Early Stages | [Thungsten](https://github.com/carbidegames/tungsten) | Layl Conway | Engine built around game-specific models, supports Glium rendering | 
 Early Stages | [Turbine](https://github.com/PistonDevelopers/turbine) | Piston Developers | Part of the Piston project | 
+Early Stages | [Nitro](https://github.com/Xaeroxe/nitro-game-engine) | Jacob Kiesel | Aims to be a complete game development solution |
 Abandoned | [Claymore](https://github.com/kvark/claymore) | Dzmitry Malyshau | 3D engine based on high-level GFX libraries | Claymore (game)
 Abandoned | [Snowmew](https://github.com/csherratt/snowmew) | Colin Sherratt | Beautiful 3D engine with GFX rendering | [Petri](https://github.com/csherratt/petri)
 Abandoned | [Whiske-rs](https://github.com/whiske-rs/whiske) | Colin Sherratt | Engine with parallel ECS, rendered with GFX | 
