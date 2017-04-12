@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 If some easy question is not addressed here, feel free to ask on [Gitter](https://gitter.im/amethyst/general).
 
 ## How to do transforms, rotation and similar things in Amethyst?
