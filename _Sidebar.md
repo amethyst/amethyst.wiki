@@ -4,11 +4,13 @@
 * [Amethyst Book][bk]
 * [API Reference][ap]
 * [Definitions][de]
+* [FAQ][faq]
 
 [ho]: https://github.com/amethyst/amethyst/wiki
 [bk]: https://www.amethyst.rs/book/
 [ap]: https://www.amethyst.rs/doc/develop/amethyst/
 [de]: https://github.com/amethyst/amethyst/wiki/Definitions
+[faq]: https://github.com/amethyst/amethyst/wiki/Frequently-Asked-Questions
 
 **Package List**
 
