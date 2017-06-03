@@ -4,16 +4,20 @@
 
 ## Contributors
 
-1. Fork the repository to your personal account and `git clone` it to your local machine.
+1. Fork the repository to your personal account and `git clone` it to your local
+   machine.
 2. Switch to the appropriate branch:
-   1. If you plan to fix a bug in a particular release, switch to the appropriate **release-X.Y** branch.
+   1. If you plan to fix a bug in a particular release, switch to the appropriate
+      **release-X.Y** branch.
    2. Otherwise, switch to the **develop** branch.
 3. Commence hacking!
-4. Once you've committed your changes, submit a pull request.
+4. If your code cannot be merged safely into the correct branch, please rebase to
+   the newest upstream.
+5. Once you've committed your changes, submit a pull request.
 
 ## Maintainers
 
-1. If all looks good, accept the pull request. If it closes an issue, please append to the commit message `close #__, #__`.
+1. If all looks good, [squash and merge][sq] the pull request.
 2. Upon accepting the pull request, decide [whether it warrants a new release][re].
 3. If it does, prepare for a new release.
    1. If the pull request was against **develop**:
@@ -36,4 +40,5 @@
    2. `amethyst_config`, `amethyst_renderer`
    3. `amethyst`
 
+[sq]: https://help.github.com/articles/about-pull-request-merges/
 [re]: https://github.com/amethyst/amethyst/wiki/Releases
