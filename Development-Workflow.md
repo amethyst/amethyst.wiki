@@ -10,10 +10,11 @@
    1. If you plan to fix a bug in a particular release, switch to the appropriate
       **release-X.Y** branch.
    2. Otherwise, switch to the **develop** branch.
-3. Commence hacking!
-4. If your code cannot be merged safely into the correct branch, please rebase to
+3. Create a new branch based on this branch.
+4. Commence hacking!
+5. If your code cannot be merged safely into the correct branch, please rebase onto
    the newest upstream.
-5. Once you've committed your changes, submit a pull request.
+6. Once you've committed your changes, submit a pull request.
 
 ## Maintainers
 
