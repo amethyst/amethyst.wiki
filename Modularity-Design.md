@@ -47,7 +47,6 @@ There should be two forms of modularity available to users in Amethyst:
 
 Implemented? | Shard name         | Depends on | First party crates needed                               | Required? | Enabled by default?
 -------------|--------------------|------------|---------------------------------------------------------|-----------|--------------------
-:x:          | `assets`           |            | `amethyst`, `amethyst_assets`                           | No        | Yes
 :x:          | `audio`            |            | `amethyst`, `amethyst_assets`                           | No        | Yes
 :x:          | `physics`          |            | `amethyst`                                              | No        | Yes
 :x:          | `rendering`        |            | `amethyst`, `amethyst_assets`, `amethyst_renderer`      | No (?)    | Yes
@@ -90,17 +89,3 @@ When designing modular software, one should keep these two rules of thumb in min
   * Cargo.toml
   * CONTRIBUTING.md
   * README.md
-
-#### Visual representation
-```
-                 +----------+
-                 | amethyst |
-                 +----+-----+
-                      |
-           +----------+----------+
-           |                     |
-           V                     V
- +---------+--------+  +---------+---------+
- | amethyst_project |  | amethyst_renderer |
- +------------------+  +-------------------+
-```
