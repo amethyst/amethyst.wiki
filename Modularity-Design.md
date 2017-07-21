@@ -15,7 +15,7 @@ Such flexibility is definitely desirable in a game engine, but being *too* flexi
 * Develop a cohesive and well-defined engine architecture.
   * Engine is provided at the top-level `amethyst` crate.
 * Extract subsystems into separate child crates as needed.
-  * Names should follow the convention `amethyst_renderer`, `amethyst_project`, etc.
+  * Names should follow the convention `amethyst_renderer`, `amethyst_config`, etc.
   * `amethyst` crate will depend on all child crates with `optional = true`.
   * Child crates must *not* depend on the `amethyst` crate in any way.
 * Permit the stripping of unused functionality from the engine in the form of *shards*.
@@ -47,21 +47,20 @@ There should be two forms of modularity available to users in Amethyst:
 
 Implemented? | Shard name         | Depends on | First party crates needed                               | Required? | Enabled by default?
 -------------|--------------------|------------|---------------------------------------------------------|-----------|--------------------
-:x:          | `assets`           |            | `amethyst`                                              | No        | Yes
-:x:          | `audio`            |            | `amethyst`                                              | No        | Yes
+:x:          | `assets`           |            | `amethyst`, `amethyst_assets`                           | No        | Yes
+:x:          | `audio`            |            | `amethyst`, `amethyst_assets`                           | No        | Yes
 :x:          | `physics`          |            | `amethyst`                                              | No        | Yes
-:x:          | `project` ([#152]) | `assets`   | `amethyst`, `amethyst_project` (?)                      | No        | Yes
-:x:          | `rendering`        | `project`  | `amethyst`, `amethyst_project` (?), `amethyst_renderer` | No (?)    | Yes
+:x:          | `rendering`        |            | `amethyst`, `amethyst_assets`, `amethyst_renderer`      | No (?)    | Yes
 
 [#152]: https://github.com/amethyst/amethyst/pull/152
 
 Please note that shard dependencies are *not* equivalent to crate dependencies! Please do not get them confused. Below is an incomplete crate dependency graph in table form for comparison:
 
-Crate name          | Required dependencies | Optional dependencies
---------------------|-----------------------|--------------------------------------------
-`amethyst`          | `specs`               | `amethyst_project` (?), `amethyst_renderer`
-`amethyst_project`  | `yaml_rust`           |
-`amethyst_renderer` | `gfx`                 | `gfx_device_dx11`, `gfx_device_gl`, etc.
+Crate name          | Required dependencies      | Optional dependencies
+--------------------|----------------------------|--------------------------------------------
+`amethyst`          | `amethyst_config`, `specs` | `amethyst_renderer`
+`amethyst_config`   | `serde`                    |
+`amethyst_renderer` | `gfx`                      | `gfx_device_dx11`, `gfx_device_gl`, etc.
 
 ### 2. Modularity through using separate crates
 
@@ -73,7 +72,11 @@ When designing modular software, one should keep these two rules of thumb in min
 #### Cargo workspace
 
 * **amethyst**
-  * **amethyst_project**
+  * **amethyst_assets**
+    * **examples**
+    * **src**
+    * Cargo.toml
+  * **amethyst_config**
     * **examples**
     * **src**
     * Cargo.toml
