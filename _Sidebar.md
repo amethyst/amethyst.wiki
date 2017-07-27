@@ -15,6 +15,7 @@
 **Package List**
 
 * [amethyst][am]
+  * amethyst_assets
   * [amethyst_config][ac]
   * [amethyst_renderer][ar]
 * [amethyst_tools][at]
@@ -31,7 +32,7 @@
   * [ECS Design][ed]
     * [Design Crossroads][ed2]
     * [Entities and Components][ec]
-    * [Processors][pr]
+    * [Systems][sy]
   * [Event Handling][eh]
   * [Modularity][md]
   * [Project Structure][ps]
@@ -44,7 +45,7 @@
 [ed]: https://github.com/amethyst/amethyst/wiki/ECS-Design
 [ed2]: https://github.com/amethyst/amethyst/wiki/ECS-Design-Crossroads
 [ec]: https://github.com/amethyst/amethyst/wiki/Entity-and-Component-Design
-[pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
+[sy]: https://github.com/amethyst/amethyst/wiki/System-Design
 [eh]: https://github.com/amethyst/amethyst/wiki/Event-Handling-Design
 [md]: https://github.com/amethyst/amethyst/wiki/Modularity-Design
 [ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
