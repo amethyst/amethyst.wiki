@@ -1,8 +1,8 @@
 > Note: The thread-safe ECS design is experiencing heavy churn. See [engine issue #10](https://github.com/amethyst/amethyst/issues/10) for the current status.
 
-Under the ECS architecture, the game engine has very little built-in functionality on its own. Most of the code resides in *processors*, or more traditionally "systems", that dynamically slot into the engine before the game's initialization. These processors process batches of components, and execute various tasks in parallel based upon them.
+Under the ECS architecture, the game engine has very little built-in functionality on its own. Most of the code resides in *systems*, or occasionally "processors", that dynamically slot into the engine before the game's initialization. These systems process batches of components, and execute various tasks in parallel based upon them.
 
-Some processor types include:
+Some system types include:
 
 * Animation
 * Audio
@@ -14,11 +14,11 @@ Some processor types include:
 ## Tentative Design
 
 ```rust
-use amethyst_ecs::{Processor, World, WorldUpdate};
+use amethyst_ecs::{System, World, WorldUpdate};
 
 pub struct Physics;
 
-impl Processor for Physics {
+impl System for Physics {
     fn on_start(&mut self) {
         // Initialize here...
     }
