@@ -17,8 +17,9 @@ The current release series is 0.X.Y "Explosive Cleric".
 ### Package List
 
 * [amethyst][am] - The game engine itself
-  * [amethyst_config][ac] - Macros for easily initializing structs from YAML files
-  * [amethyst_renderer][ar] - Parallel renderer powered by [GFX][gf]
+  * amethyst_assets - Asynchronous asset management framework
+  * [amethyst_config][ac] - Macros for declaring and loading configuration files
+  * [amethyst_renderer][ar] - Parallel renderer powered by [gfx][gf]
 * [amethyst_tools][at] - Command-line tools to help manage game projects
 
 [am]: https://crates.io/crates/amethyst/
@@ -41,7 +42,7 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
   * [ECS Design][ed]
     * [Design Crossroads][ed2]
     * [Entities and Components][ec]
-    * [Processors][pr]
+    * [Systems][sy]
   * [Event Handling][eh]
   * [Modularity][md]
   * [Project Structure][ps]
@@ -54,7 +55,7 @@ Amethyst's overall design is very much in a nebulous state right now, but you ca
 [ed]: https://github.com/amethyst/amethyst/wiki/ECS-Design
 [ed2]: https://github.com/amethyst/amethyst/wiki/ECS-Design-Crossroads
 [ec]: https://github.com/amethyst/amethyst/wiki/Entity-and-Component-Design
-[pr]: https://github.com/amethyst/amethyst/wiki/Processor-Design
+[sy]: https://github.com/amethyst/amethyst/wiki/System-Design
 [eh]: https://github.com/amethyst/amethyst/wiki/Event-Handling-Design
 [md]: https://github.com/amethyst/amethyst/wiki/Modularity-Design
 [ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
