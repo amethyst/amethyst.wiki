@@ -17,7 +17,7 @@ The current release series is 0.X.Y "Explosive Cleric".
 ### Package List
 
 * [amethyst][am] - The game engine itself
-  * amethyst_assets[aa] - Asynchronous asset management framework
+  * [amethyst_assets][aa] - Asynchronous asset management framework
   * [amethyst_config][ac] - Macros for declaring and loading configuration files
   * [amethyst_input][ai] - Winit compatible input state manager.
   * [amethyst_renderer][ar] - Parallel renderer powered by [gfx][gf]
