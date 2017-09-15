@@ -16,12 +16,12 @@
 
 ### Package List
 
-* [amethyst][am] - The game engine itself
-  * [amethyst_assets][aa] - Asynchronous asset management framework
-  * [amethyst_config][ac] - Macros for declaring and loading configuration files
-  * [amethyst_input][ai] - Winit compatible input state manager.
-  * [amethyst_renderer][ar] - Parallel renderer powered by [gfx][gf]
-* [amethyst_tools][at] - Command-line tools to help manage game projects
+* [amethyst][am]
+  * [amethyst_assets][aa]
+  * [amethyst_config][ac]
+  * [amethyst_input][ai]
+  * [amethyst_renderer][ar]
+* [amethyst_tools][at]
 
 [aa]: https://crates.io/crates/amethyst_assets/
 [am]: https://crates.io/crates/amethyst/
