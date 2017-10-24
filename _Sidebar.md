@@ -14,20 +14,26 @@
 
 **Package List**
 
-### Package List
-
 * [amethyst][am]
+  * [amethyst_core][ac]
   * [amethyst_assets][aa]
-  * [amethyst_config][ac]
+  * [amethyst_config][ac2]
   * [amethyst_input][ai]
   * [amethyst_renderer][ar]
+  * [amethyst_audio][aa2]
+  * [amethyst_gltf][ag]
+  * [amethyst_utils][au]
 * [amethyst_tools][at]
 
-[aa]: https://crates.io/crates/amethyst_assets/
 [am]: https://crates.io/crates/amethyst/
-[ac]: https://crates.io/crates/amethyst_config/
+[ac]: https://crates.io/crates/amethyst_core/
+[aa]: https://crates.io/crates/amethyst_assets/
+[ac2]: https://crates.io/crates/amethyst_config/
 [ai]: https://crates.io/crates/amethyst_input/
 [ar]: https://crates.io/crates/amethyst_renderer/
+[aa2]: https://crates.io/crates/amethyst_audio/
+[ag]: https://crates.io/crates/amethyst_gltf/
+[au]: https://crates.io/crates/amethyst_utils/
 [at]: https://crates.io/crates/amethyst_tools/
 
 **Design Documents**
