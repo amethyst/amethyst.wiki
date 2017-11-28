@@ -2,8 +2,6 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 
 [gi]: https://gitter.im/amethyst/general
 
-The current release series is 0.X.Y "Explosive Cleric".
-
 ### Basics
 
 * Game developers should read the [Amethyst Book][bk].
@@ -45,7 +43,7 @@ These pages describe the overall design for Amethyst going forward. Anyone willi
 [di]: https://github.com/amethyst/amethyst/blob/master/CONTRIBUTING.md#useful-resources
 
 Amethyst's overall design is very much in a nebulous state right now, but you can peek at the details if you're interested in what it could become.
-The design documents must not necessarily reflect the final representation and are not always updated.
+The design documents might not necessarily reflect the final representation and are not always updated.
 
 * Engine
   * [Game State Machine][gs]
