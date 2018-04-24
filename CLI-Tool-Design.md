@@ -2,7 +2,7 @@ The development of an Amethyst project can be further automated by installing a 
 
 See the living implementation of this design at [amethyst_tools](https://github.com/amethyst/tools/tree/master/src/cli/).
 
-# Attention! At this moment `amethyst_tool` outdated and shouldn't be used.
+# Attention! At this moment `amethyst_tool` is outdated and shouldn't be used.
 Prefer using `cargo` with specific [project template](https://github.com/amethyst/project_template):
 ```
 cargo new mygame --template https://github.com/amethyst/project_template
