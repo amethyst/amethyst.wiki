@@ -8,6 +8,7 @@ Active | [GGEZ](https://github.com/ggez/ggez) | Rafael Epplée | Make good games
 Active | [Amethyst](https://github.com/amethyst/amethyst) | Eyal Kalderon, et al. | Data-oriented game engine with GFX renderer and Specs Parallel ECS | 
 Active | [Three-rs](https://github.com/kvark/three-rs) | Dzmitry Malyshau | ThreeJS-inspired 3D engine for quick prototyping |
 Early Stages | [Gunship-rs](https://github.com/excaliburHisSheath/gunship-rs) | David LeGare | "The game engine for people who don't like making games" | 
+Early Stages | [Unrust](https://github.com/unrust/unrust) | Edwin Cheng | "A pure rust based (webgl 2.0 / native) game engine" | 
 Abandoned | [Anima](http://www.anima-engine.org/) | Dragoș Tiselice, et al. | Quirky performance oriented game engine | 
 Abandoned | [Tungsten](https://github.com/carbidegames/tungsten) | Layl Conway | Engine built around game-specific models, supports Glium rendering | 
 Abandoned | [Turbine](https://github.com/PistonDevelopers/turbine) | Piston Developers | A 3D game engine with built-in editor, part of the Piston project | 
