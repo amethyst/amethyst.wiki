@@ -8,7 +8,7 @@ Welcome to the Amethyst wiki! This wiki is still being built, so some things may
 * A crate-level API reference can be found [here][ap].
 * A glossary of common terms can be found [here][gl].
 
-[bk]: https://www.amethyst.rs/book/master/book/index.html
+[bk]: https://www.amethyst.rs/book/master/
 [ap]: https://www.amethyst.rs/doc/master/doc/amethyst/index.html
 [gl]: https://github.com/amethyst/amethyst/wiki/Definitions
 
