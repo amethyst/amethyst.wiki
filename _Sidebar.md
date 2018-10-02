@@ -7,7 +7,7 @@
 * [FAQ][faq]
 
 [ho]: https://github.com/amethyst/amethyst/wiki
-[bk]: https://www.amethyst.rs/book/
+[bk]: https://www.amethyst.rs/book/master/
 [ap]: https://www.amethyst.rs/doc/develop/amethyst/
 [de]: https://github.com/amethyst/amethyst/wiki/Definitions
 [faq]: https://github.com/amethyst/amethyst/wiki/Frequently-Asked-Questions
