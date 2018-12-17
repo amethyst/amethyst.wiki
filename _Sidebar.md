@@ -74,6 +74,11 @@
 [re]: https://github.com/amethyst/amethyst/wiki/Releases
 [wf]: https://github.com/amethyst/amethyst/wiki/Development-Workflow
 
+**Organizational Structure**
+
+* [Teams][teams]
+
+[teams]: https://github.com/amethyst/amethyst/wiki/Teams
 **Community**
 
 * [Other Game Engines in Rust][oe]
