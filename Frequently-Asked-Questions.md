@@ -14,3 +14,15 @@ Try adding the resource by inserting it manually or using the `setup` method.
 ```
 
 You can get Amethyst to tell you what Resource hasn't been initialized by using the nightly compiler and enabling the `nightly` flag for the Amethyst crate.
+
+## My application's console output is a mess!
+
+Amethyst outputs to the console using the crate `log`. You can manage the verbosity of your application's console output by changing the `RUST_LOG` environment variable. A way to do this from your application, for example, would be the following:
+
+```rust
+if env::var("RUST_LOG").is_err() {
+    env::set_var("RUST_LOG", "debug,gfx_device_gl=warn,amethyst_assets=warn");
+}
+```
+
+As you can see, you can handle the individual logging levels for different crates, which comes especially in handy for crates that can be somewhat noisy.
