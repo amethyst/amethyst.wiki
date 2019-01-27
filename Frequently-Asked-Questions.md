@@ -15,6 +15,21 @@ Try adding the resource by inserting it manually or using the `setup` method.
 
 You can get Amethyst to tell you what Resource hasn't been initialized by using the nightly compiler and enabling the `nightly` flag for the Amethyst crate.
 
+### In Dependencies:
+
+```toml
+[dependencies]
+amethyst = { version = "X.XX", features = ["nightly"] }
+```
+
+### In Separate Table:
+
+```toml
+[dependencies.amethyst]
+version = "X.XX"
+features = ["nightly"]
+```
+
 ## My application's console output is a mess!
 
 Amethyst outputs to the console using the crate `log`. You can manage the verbosity of your application's console output by changing the `RUST_LOG` environment variable. A way to do this from your application, for example, would be the following:
