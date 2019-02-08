@@ -46,7 +46,7 @@ world.register::<NotRegisteredType>();
 
 ## My application's console output is a mess!
 
-Amethyst outputs to the console using the crate `log`. You can manage the verbosity of your application's console output by changing the `RUST_LOG` environment variable. A way to do this from your application, for example, would be the following:
+Amethyst outputs to the console using the [`log`][log] crate. You can manage the verbosity of your application's console output by changing the `RUST_LOG` environment variable. A way to do this from your application, for example, would be the following:
 
 ```rust
 if env::var("RUST_LOG").is_err() {
@@ -54,7 +54,10 @@ if env::var("RUST_LOG").is_err() {
 }
 ```
 
-As you can see, you can handle the individual logging levels for different crates, which comes especially in handy for crates that can be somewhat noisy.
+As you can see, you can handle the individual logging levels for different crates, which comes especially in handy for crates that can be somewhat noisy. You'll find the docs for `log` [here][log.docs].
+
+[log]: https://github.com/rust-lang-nursery/log
+[log.docs]: https://docs.rs/log/0.4.6/log/
 
 ## How to change the color of my sprites?
 
