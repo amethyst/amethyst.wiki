@@ -44,6 +44,14 @@ Make a simple Amethyst application that any user can download and execute on any
 
 I also have a longer term play in mind for such a demo application. It could have two lists of: "Official demos" and "Community demos". In official we'd only put the stuff that we've blessed as a team. Community demos on the other hand would have a much lower threshold; basically, if it runs and demonstrates *some* Amethyst feature, it's accepted. This would be a great starter task for new contributors that requires very little onboarding and oversight.
 
+## Gaiku Terrain Editor
+
+https://github.com/norman784/gaiku
+
+- Implement Octree (need research about DAG over SVO, but will most likely be an optimization for static terrains)
+- Research how to use textures and still be compatible (or at least easy to integrate into game engines, amethyst, assets pipeline)
+- Implement greedy meshing (for cube voxels) and TIN/RTIN (for other cases)
+
 ## CLI Improvements
 
 If we could come up with some good tasks for our CLI and tooling that could be an excellent self-contained project.
