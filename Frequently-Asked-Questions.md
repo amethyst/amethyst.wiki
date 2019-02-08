@@ -19,20 +19,30 @@ Try adding the resource by inserting it manually or using the `setup` method.
 
 You can get Amethyst to tell you what Resource hasn't been initialized by using the nightly compiler and enabling the `nightly` flag for the Amethyst crate.
 
-### In Dependencies:
+#### In Dependencies:
 
 ```toml
 [dependencies]
 amethyst = { version = "X.XX", features = ["nightly"] }
 ```
 
-### In Separate Table:
+#### In Separate Table:
 
 ```toml
 [dependencies.amethyst]
 version = "X.XX"
 features = ["nightly"]
 ```
+
+### Registering resources
+
+Once you've identified the type that needs registered, you can do so in your `GameState` using [`world.register<T>()`][world.register]:
+
+```rust
+world.register::<NotRegisteredType>();
+```
+
+[world.register]: https://www.amethyst.rs/doc/master/doc/amethyst/prelude/struct.World.html#method.register
 
 ## My application's console output is a mess!
 
