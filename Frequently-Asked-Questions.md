@@ -41,3 +41,17 @@ if env::var("RUST_LOG").is_err() {
 ```
 
 As you can see, you can handle the individual logging levels for different crates, which comes especially in handy for crates that can be somewhat noisy.
+
+## How to change the color of my sprites?
+
+If you add the [`amethyst::renderer::Rgba`][Rgba] component to your entity, passes should multiply the rendered sprite with that color. Values are specified in the range of `0.0` . . . `1.0`:
+
+```rust
+world
+    .create_entity()
+    // Other Stuff...
+    .with(Rgba(1.0, 0.5, 0.0, 1.0))
+    .build();
+```
+
+[Rgba]: https://www.amethyst.rs/doc/master/doc/amethyst_renderer/struct.Rgba.html#as-a-component 
