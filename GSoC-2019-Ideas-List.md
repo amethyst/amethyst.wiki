@@ -13,7 +13,7 @@ Our initial goal is to render the simplest possible demo of Amethyst in a browse
 
 Currently, Amethyst provides a rudimentary audio API including simple sound playback and straightforward spatial sounds through the `amethyst_audio` crate. This crate accomplishes this currently through the `rodio` crate, which is a layer around the `cpal` crate for creating PCM streams out of mp3's, etc. The `cpal` crate, while providing API's for input and output PCM buffers, might be difficult to simply integrate into the loop used in Amethyst through `System`s and their `Dispatch`ers due to ownership, memory, and latency constraints, depending on the period with which a `System` is allowed to run. A possible solution to this may be perhaps buffering audio a frame ahead of time, although this may not be necessary, and the final solution may not even remotely fit this shape. The mentor and student must examine what requirements are necessary and, if time permits, write an implementation.
 
-## Goals
+#### Goals
 
 - Investigate API design space for ECS-accessible audio streams
   - Must be able to fit latency requirements necessary for realtime audio streams
