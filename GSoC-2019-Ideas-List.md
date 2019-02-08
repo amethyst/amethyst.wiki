@@ -1,3 +1,9 @@
+If you have any questions about these ideas and the people you'll be working with, you can contact us through any of these channels:
+
+- erlend-sh@amethyst-engine.org
+- https://discord.gg/amethyst
+- https://community.amethyst-engine.org
+
 ## WASM support
 
 The necessary foundation for WebAssembly is quickly coming together:
