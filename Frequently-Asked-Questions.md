@@ -2,7 +2,11 @@ If some easy question is not addressed here, feel free to ask on [Discord](https
 
 ## How to do algebra for transforms, rotation and similar things in Amethyst?
 
-Amethyst uses [nalgebra](https://www.nalgebra.org/) as its primary math library, however this does not mean you have to use it for your own computations. nalgebra allows "transitive" conversions to any other math library in rust, as in it will allow you to convert into types such as `[f32; 3]`. So as long as the math library you want to use supports converting from those types, it should be fine.
+Amethyst uses [nalgebra][] as its primary math library, however this does not mean you have to use it for your own computations. nalgebra allows "transitive" conversions to any other math library in rust, as in it will allow you to convert into types such as `[f32; 3]` using the [`std::convert::Into`][Into] Trait, such as on the [`Matrix`][MatrixInto] type (from which many types in nalgebra are built on). So as long as the math library you want to use supports converting from those types, it should be fine.
+
+[nalgebra]: https://www.nalgebra.org/
+[Into]: https://doc.rust-lang.org/std/convert/trait.Into.html
+[MatrixInto]: https://www.nalgebra.org/rustdoc/nalgebra/base/struct.Matrix.html#impl-Into%3C%5BN%3B%203%5D%3E-1
 
 ## Resource does not exist, but what Resource?
 
