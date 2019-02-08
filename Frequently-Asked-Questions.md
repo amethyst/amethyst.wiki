@@ -42,7 +42,12 @@ Once you've identified the type that needs registered, you can do so in your `Ga
 world.register::<NotRegisteredType>();
 ```
 
+However, take note that some built in Resource types are registered automatically, and when they're missing it might mean that you've missed a step in using them correctly. An example of this would be the Storages for [`Handle<Texture>`][HandleTexture] or [`SpriteRender`][SpriteRender] not being registered because a render pass has not been setup, such as [`DrawFlat2D`][DrawFlat2D].
+
 [world.register]: https://www.amethyst.rs/doc/master/doc/amethyst/prelude/struct.World.html#method.register
+[HandleTexture]: https://www.amethyst.rs/doc/master/doc/amethyst_renderer/type.TextureHandle.html
+[SpriteRender]: https://www.amethyst.rs/doc/master/doc/amethyst_renderer/struct.SpriteRender.html
+[DrawFlat2D]: https://www.amethyst.rs/doc/master/doc/amethyst_renderer/struct.DrawFlat2D.html
 
 ## My application's console output is a mess!
 
