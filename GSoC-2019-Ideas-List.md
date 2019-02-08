@@ -20,10 +20,6 @@ Currently, Amethyst provides a rudimentary audio API including simple sound play
   - Must be able to modify existing audio streams within `System`s or `System`-like interfaces, such as for audio effects
   - Must be able to programmatically create and write to audio streams, such as for synthesis
 
-There may be inaccuracies in this as I'm not entirely familiar with the relevant code, so if anybody is able to see problems in this description please coin in!
-
-I would also recommend some features I'd think are desirable for `nitric` (such as more complicated execution strategies) but since it's not currently under the Amethyst organization, I don't think it's a fit here :persevere:
-
 ## Stats integration with Sentry
 
 [Sentry](https://sentry.io/welcome/) is open source error-tracking software. They have a [Rust API](https://github.com/getsentry/sentry-rust). They also have an [example plugin for Unity3D](https://github.com/getsentry/sentry-unity). We would like to build something similar for Amethyst.
