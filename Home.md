@@ -1,6 +1,6 @@
-Welcome to the Amethyst wiki! This wiki is still being built, so some things may be missing or incomplete. If you have any questions, please [ask them on Gitter][gi].
+Welcome to the Amethyst wiki! This wiki is still being built, so some things may be missing or incomplete. If you have any questions, please [ask them on Discord][dc].
 
-[gi]: https://gitter.im/amethyst/general
+[dc]: https://discord.gg/amethyst
 
 ### Basics
 
