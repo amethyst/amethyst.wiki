@@ -3,3 +3,10 @@ Currently, Amethyst provides a rudimentary audio API including simple sound play
 # Use Stories
 
 - Changing pitch for position of items for vision-impaired users
+
+# Relevant Whitepapers
+
+- [Interactive Sound Propagation with Bidirectional Path Tracing][bst]
+
+
+[bst]: http://kunzhou.net/zjugaps/bst/bst.pdf
