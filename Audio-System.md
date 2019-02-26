@@ -1,5 +1,20 @@
 Currently, Amethyst provides a rudimentary audio API including simple sound playback and straightforward spatial sounds through the amethyst_audio crate. This crate accomplishes this currently through the rodio crate, which is a layer around the cpal crate for creating PCM streams out of mp3's, etc.
 
+# Possible Features
+
+## Core API
+
+- Ability to perform audio synthesis (Procedurally create audio streams)
+- Ability to apply audio filters (Procedurally affect audio streams)
+- Ability to read audio streams ie for networking
+
+## 3D 
+
+- [HRTF][hrtf] for 3D Sound receivers
+- [Path traced sound propagation][bst]
+- Material-based occlusion
+- Material-based reflection
+
 # Use Stories
 
 - Changing pitch for position of items for vision-impaired users
