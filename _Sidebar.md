@@ -49,6 +49,7 @@
   * [Project Structure][ps]
     * [Configuration][cf]
 * [Renderer][rd]
+* [Audio][audio]
 * Tooling
   * [CLI][ct]
 
@@ -62,6 +63,7 @@
 [ps]: https://github.com/amethyst/amethyst/wiki/Project-Structure-Design
 [cf]: https://github.com/amethyst/amethyst/wiki/Configuration-Design
 [rd]: https://github.com/amethyst/amethyst/wiki/Renderer-Design
+[audio]: https://github.com/amethyst/amethyst/wiki/Audio-System
 [ct]: https://github.com/amethyst/amethyst/wiki/CLI-Tool-Design
 
 **Development**
