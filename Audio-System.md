@@ -23,5 +23,5 @@ Currently, Amethyst provides a rudimentary audio API including simple sound play
 
 - [Interactive Sound Propagation with Bidirectional Path Tracing][bst]
 
-
+[hrtf]: https://en.wikipedia.org/wiki/Head-related_transfer_function
 [bst]: http://kunzhou.net/zjugaps/bst/bst.pdf
