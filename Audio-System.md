@@ -22,7 +22,9 @@ Currently, Amethyst provides a rudimentary audio API including simple sound play
 # Relevant Whitepapers
 
 - [Interactive Sound Propagation with Bidirectional Path Tracing][bst]
+- [Dynamic audio in destructible levels in Rainbow Six: Siege][r6s]
 
 [bst video]: https://www.youtube.com/watch?v=DzsZ2qMtEUE
 [hrtf]: https://en.wikipedia.org/wiki/Head-related_transfer_function
 [bst]: http://kunzhou.net/zjugaps/bst/bst.pdf
+[r6s]: https://www.gamasutra.com/view/news/288565/Game_Design_Deep_Dive_Dynamic_audio_in_destructible_levels_in_Rainbow_Six_Siege.php
