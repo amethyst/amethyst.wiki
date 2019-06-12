@@ -1,0 +1,1 @@
+This is a placeholder page for a static assertion fired for no backend.
