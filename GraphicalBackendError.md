@@ -24,3 +24,11 @@ amethyst = "*"
 vulkan = ["amethyst/vulkan"]
 metal = ["amethyst/metal"]
 ```
+
+Now, you can run your game using
+
+```rust
+cargo run --features "vulkan"
+```
+
+(replace `"vulkan"` with any available backend for your platform)
