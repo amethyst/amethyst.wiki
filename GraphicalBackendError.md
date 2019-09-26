@@ -1,7 +1,7 @@
 Hello, you've probably come here because you got the following error message:
 
 ```
-You must specify at least one graphical backend feature: `vulan`, `metal`, `empty`. See the wiki article https://github.com/amethyst/amethyst/wiki/GraphicalBackendError for more details.
+You must specify at least one graphical backend feature: `vulkan`, `metal`, `empty`. See the wiki article https://github.com/amethyst/amethyst/wiki/GraphicalBackendError for more details.
 ```
 
 This error will come up if you're trying to run an Amethyst application without enabling a graphics backend feature.
